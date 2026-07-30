@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="../support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Steuerberaterin München | Kanzlei Jasmina Hodzic – Steuerberatung, Erbschaftsteuer, Internationales Steuerrecht</title>
+<meta name="description" content="Steuerkanzlei in München-Solln: laufende Steuerberatung, Jahresabschlüsse, Erbschaft- & Schenkungsteuer, internationales Steuerrecht, Umstrukturierung. Persönlich, digital, mehrsprachig. Kostenloses Erstgespräch: +49 89 541 990 940." />
+<meta property="og:title" content="Kanzlei Jasmina Hodzic – Steuerberaterin in München" />
+<meta property="og:description" content="Ordnung in Ihren Zahlen. Persönliche, digitale Steuerberatung für Unternehmen und Privatpersonen in München." />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="de_DE" />
+<meta name="theme-color" content="#F7F3EA" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Source+Sans+3:ital,wght@0,300..700;1,400&display=swap" rel="stylesheet" />
+<style>
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{margin:0;background:#F7F3EA;color:#172641;font-family:'Source Sans 3',system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+  section[id]{scroll-margin-top:92px;}
+  a{color:#8F6528;text-decoration:none;}
+  a:hover{color:#172641;}
+  img{display:block;max-width:100%;}
+  button,input,select,textarea{font-family:inherit;font-size:inherit;color:inherit;}
+  ::selection{background:#172641;color:#F7F3EA;}
+  input[type=range]{accent-color:#A9773A;}
+  @keyframes v3line{from{transform:translateY(105%);}to{transform:translateY(0);}}
+  @keyframes v3fade{from{opacity:0;transform:translateY(16px);}to{opacity:1;transform:none;}}
+  @keyframes v3rule{from{transform:scaleX(0);}to{transform:scaleX(1);}}
+  @keyframes v3float{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
+  @keyframes v3marq{from{transform:translate3d(0,0,0);}to{transform:translate3d(-50%,0,0);}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AccountingService","name":"Kanzlei Jasmina Hodzic – Steuerberaterin München","url":"https://steuerberaterin-hodzic.de/","telephone":"+4989541990940","email":"info@steuerberaterin-hodzic.de","priceRange":"$$","vatID":"DE363797524","address":{"@type":"PostalAddress","streetAddress":"Mühlthaler Str. 91c","postalCode":"81475","addressLocality":"München","addressRegion":"Bayern","addressCountry":"DE"},"geo":{"@type":"GeoCoordinates","latitude":48.0915079,"longitude":11.480529},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"09:00","closes":"16:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"09:00","closes":"13:00"}],"knowsLanguage":["de","bs","hr","sr","en"],"areaServed":[{"@type":"City","name":"München"},{"@type":"AdministrativeArea","name":"Bayern"}],"founder":{"@type":"Person","name":"Jasmina Hodzic","jobTitle":"Steuerberaterin","honorificSuffix":"LL.M., M.A."}}
+</script>
+</helmet>
+
+<sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">
+  <div style="position:fixed;left:clamp(14px,2.2vw,30px);top:0;bottom:0;width:34px;z-index:95;display:flex;flex-direction:column;align-items:center;pointer-events:none;">
+    <span style="width:1px;flex:1;background:rgba(23,38,65,.14);position:relative;overflow:hidden;">
+      <span ref="{{ railRef }}" style="position:absolute;top:0;left:0;width:1px;height:100%;background:#A9773A;transform:scaleY(0);transform-origin:50% 0;"></span>
+    </span>
+    <span ref="{{ railLabelRef }}" style="writing-mode:vertical-rl;font-family:'Newsreader',serif;font-style:italic;font-size:14px;color:#8F6528;padding:16px 0;letter-spacing:.02em;">Kanzlei Hodzic</span>
+    <span style="width:1px;flex:1;background:rgba(23,38,65,.14);"></span>
+  </div>
+</sc-if>
+
+<header ref="{{ navRef }}" style="position:fixed;top:0;left:0;right:0;z-index:100;border-bottom:1px solid rgba(23,38,65,0);transition:background .45s ease,border-color .45s ease;">
+  <div style="width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(18px,4.5vw,72px);height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px;">
+    <a href="#top" style="display:flex;align-items:baseline;gap:12px;flex-shrink:0;">
+      <span style="font-family:'Newsreader',serif;font-size:24px;color:#172641;letter-spacing:-.01em;">Hodzic</span>
+      <span style="font-family:'Newsreader',serif;font-style:italic;font-size:14px;color:#8F6528;white-space:nowrap;">Steuerkanzlei München</span>
+    </a>
+    <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">
+      <nav style="display:flex;align-items:center;gap:30px;flex-shrink:0;">
+        <a href="#leistungen" style="font-size:15px;color:#3D4A61;white-space:nowrap;transition:color .2s;" style-hover="color:#A9773A;">Leistungen</a>
+        <a href="#kanzlei" style="font-size:15px;color:#3D4A61;white-space:nowrap;transition:color .2s;" style-hover="color:#A9773A;">Kanzlei</a>
+        <a href="#check" style="font-size:15px;color:#3D4A61;white-space:nowrap;transition:color .2s;" style-hover="color:#A9773A;">Steuer-Check</a>
+        <a href="#ablauf" style="font-size:15px;color:#3D4A61;white-space:nowrap;transition:color .2s;" style-hover="color:#A9773A;">Ablauf</a>
+        <a href="#karriere" style="font-size:15px;color:#3D4A61;white-space:nowrap;transition:color .2s;" style-hover="color:#A9773A;">Karriere</a>
+        <a href="tel:+498954199094" style="font-size:15px;color:#172641;font-weight:600;white-space:nowrap;padding-left:26px;border-left:1px solid rgba(23,38,65,.16);transition:color .2s;" style-hover="color:#A9773A;">089 541 990 940</a>
+        <a href="#kontakt" style="display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:2px;background:#172641;color:#F7F3EA;font-size:14.5px;font-weight:600;white-space:nowrap;transition:background .3s,transform .3s cubic-bezier(.2,.8,.2,1);" style-hover="background:#A9773A;color:#FFFDF8;transform:translateY(-2px);">Erstgespräch</a>
+      </nav>
+    </sc-if>
+    <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <a href="tel:+498954199094" aria-label="Anrufen" style="width:46px;height:46px;border-radius:2px;border:1px solid rgba(23,38,65,.18);display:grid;place-items:center;color:#172641;font-size:17px;">✆</a>
+        <button onClick="{{ openMenu }}" aria-label="Menü öffnen" style="width:46px;height:46px;border-radius:2px;background:#172641;border:none;color:#F7F3EA;cursor:pointer;display:grid;place-items:center;font-size:15px;">☰</button>
+      </div>
+    </sc-if>
+  </div>
+</header>
+
+<main id="top" style="width:100%;overflow-x:hidden;">
+
+  <section data-screen-label="Hero" style="position:relative;min-height:100svh;display:flex;align-items:center;padding:112px 0 56px;background-color:#F7F3EA;background-image:repeating-linear-gradient(180deg,rgba(23,38,65,.055) 0 1px,rgba(23,38,65,0) 1px 38px),radial-gradient(115% 85% at 8% 0%,#FFFDF8 0%,rgba(255,253,248,0) 58%),linear-gradient(160deg,#FBF7EF 0%,#F5F0E5 54%,#EDE5D6 100%);overflow:hidden;">
+    <div style="position:relative;width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(18px,4.5vw,72px);display:flex;flex-wrap:wrap;align-items:center;gap:clamp(32px,3vw,56px);">
+      <div style="flex:1 1 500px;min-width:0;">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(20px,2.6vw,30px);">
+          <span style="width:clamp(26px,4vw,54px);height:1px;background:#A9773A;transform-origin:0 50%;animation:v3rule .9s cubic-bezier(.2,.8,.2,1) both;"></span>
+          <span style="font-family:'Newsreader',serif;font-style:italic;font-size:clamp(15px,1.25vw,18px);color:#8F6528;animation:v3fade .8s ease .1s both;">Steuerberaterin · Wirtschaftsjuristin · LL.M. · M.A. Taxation</span>
+        </div>
+        <h1 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(42px,6.6vw,96px);line-height:.98;letter-spacing:-.028em;margin:0;color:#172641;">
+          <span style="display:block;overflow:hidden;"><span style="display:block;animation:v3line 1.1s cubic-bezier(.16,1,.3,1) .05s both;">Steuern, die Ihnen</span></span>
+          <span style="display:block;overflow:hidden;"><span style="display:block;animation:v3line 1.1s cubic-bezier(.16,1,.3,1) .17s both;">Zeit zurückgeben —</span></span>
+          <span style="display:block;overflow:hidden;"><span style="display:block;font-style:italic;color:#8F6528;animation:v3line 1.1s cubic-bezier(.16,1,.3,1) .29s both;">und Ruhe.</span></span>
+        </h1>
+        <p style="max-width:52ch;margin:clamp(22px,2.4vw,30px) 0 0;font-size:clamp(16.5px,1.25vw,19px);line-height:1.66;color:#59544A;text-wrap:pretty;animation:v3fade .9s ease .5s both;">Kanzlei Jasmina Hodzic in München-Solln. Persönliche Betreuung für Unternehmen und Privatpersonen — laufende Buchhaltung, Erbschaftsteuer und internationales Steuerrecht. Digital, mehrsprachig, mit fester Ansprechpartnerin.</p>
+        <div style="display:flex;align-items:center;gap:10px;margin-top:clamp(20px,2.2vw,28px);animation:v3fade .9s ease .55s both;">
+          <span style="width:7px;height:7px;border-radius:9px;background:#5C7A52;flex-shrink:0;"></span>
+          <span style="font-size:14.5px;color:#59544A;">Erstgespräch kostenlos · Antwort in der Regel innerhalb eines Arbeitstages</span>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(20px,2.2vw,26px);animation:v3fade .9s ease .6s both;">
+          <a href="#kontakt" onMouseMove="{{ magnet }}" onMouseLeave="{{ unmagnet }}" style="display:inline-flex;align-items:center;gap:12px;padding:18px 30px;border-radius:2px;background:#172641;color:#F7F3EA;font-size:16px;font-weight:600;transition:background .35s,transform .35s cubic-bezier(.2,.8,.2,1);" style-hover="background:#A9773A;color:#FFFDF8;">Kostenloses Erstgespräch <span>→</span></a>
+          <a href="#check" style="display:inline-flex;align-items:center;gap:12px;padding:18px 30px;border-radius:2px;border:1px solid rgba(23,38,65,.22);color:#172641;font-size:16px;font-weight:600;transition:border-color .35s,background .35s;" style-hover="border-color:#A9773A;background:rgba(169,119,58,.08);color:#172641;">Steuer-Schnellcheck</a>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:clamp(22px,3vw,46px);margin-top:clamp(38px,4.4vw,58px);padding-top:clamp(22px,2.6vw,30px);border-top:1px solid rgba(23,38,65,.14);animation:v3fade 1s ease .72s both;">
+          <span style="display:flex;flex-direction:column;gap:4px;">
+            <span style="font-family:'Newsreader',serif;font-size:31px;line-height:1;color:#172641;">4,8<span style="font-size:16px;color:#8B857A;">/5</span></span>
+            <span style="font-size:12.5px;color:#8B857A;letter-spacing:.02em;">Google-Bewertung</span>
+          </span>
+          <span style="display:flex;flex-direction:column;gap:4px;">
+            <span style="font-family:'Newsreader',serif;font-size:31px;line-height:1;color:#172641;">200+</span>
+            <span style="font-size:12.5px;color:#8B857A;letter-spacing:.02em;">Mandanten</span>
+          </span>
+          <span style="display:flex;flex-direction:column;gap:4px;">
+            <span style="font-family:'Newsreader',serif;font-size:31px;line-height:1;color:#172641;">10</span>
+            <span style="font-size:12.5px;color:#8B857A;letter-spacing:.02em;">Jahre Erfahrung</span>
+          </span>
+          <span style="display:flex;flex-direction:column;gap:4px;">
+            <span style="font-family:'Newsreader',serif;font-size:31px;line-height:1;color:#172641;">4</span>
+            <span style="font-size:12.5px;color:#8B857A;letter-spacing:.02em;">Sprachen im Haus</span>
+          </span>
+        </div>
+      </div>
+      <div style="flex:1 1 340px;max-width:500px;min-width:0;position:relative;animation:v3fade 1.1s ease .35s both;">
+        <div style="position:relative;border-radius:3px;overflow:hidden;background:linear-gradient(165deg,#22355A 0%,#172641 58%,#101B2E 100%);box-shadow:0 50px 90px -46px rgba(16,27,46,.6);">
+          <img src="../img/jasmina-portrait.png" alt="Jasmina Hodzic — Steuerberaterin, Wirtschaftsjuristin (LL.M., M.A.) in München" style="width:100%;height:auto;aspect-ratio:4/4.5;object-fit:cover;object-position:50% 18%;" />
+          <span style="position:absolute;inset:auto 0 0 0;height:58%;background:linear-gradient(180deg,rgba(16,27,46,0) 0%,rgba(16,27,46,.72) 52%,rgba(16,27,46,.96) 100%);pointer-events:none;"></span>
+          <canvas ref="{{ heroRef }}" style="position:absolute;left:0;right:0;bottom:14%;width:100%;height:52%;display:block;cursor:grab;touch-action:pan-y;"></canvas>
+          <div style="position:absolute;inset:auto 0 0 0;padding:22px 24px 20px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;pointer-events:none;">
+            <span style="display:flex;flex-direction:column;gap:5px;">
+              <span style="font-family:'Newsreader',serif;font-size:26px;line-height:1.1;color:#F7F3EA;">Jasmina Hodzic</span>
+              <span style="font-family:'Newsreader',serif;font-style:italic;font-size:14.5px;color:#D8B77A;">Steuerberaterin · LL.M. · M.A. Taxation</span>
+            </span>
+            <span style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#93A0B4;text-align:right;white-space:nowrap;">ziehen<br />zum drehen</span>
+          </div>
+        </div>
+        <div style="position:absolute;left:-16px;top:24px;padding:13px 17px;border-radius:3px;background:#FFFDF8;border:1px solid #E6DECE;box-shadow:0 20px 40px -22px rgba(23,38,65,.4);animation:v3float 7s ease-in-out infinite;">
+          <span style="display:flex;align-items:center;gap:9px;">
+            <span style="font-family:'Newsreader',serif;font-size:24px;line-height:1;color:#172641;">4,8</span>
+            <span style="display:flex;flex-direction:column;gap:2px;">
+              <span style="font-size:11px;letter-spacing:.1em;color:#A9773A;">★★★★★</span>
+              <span style="font-size:11px;color:#6B6455;">Google</span>
+            </span>
+          </span>
+        </div>
+        <div style="position:absolute;right:-14px;bottom:-16px;padding:13px 17px;border-radius:3px;background:#A9773A;box-shadow:0 20px 40px -22px rgba(23,38,65,.5);animation:v3float 8.5s ease-in-out .9s infinite;">
+          <span style="display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#FBF3E4;">Schwerpunkt</span>
+          <span style="display:block;font-size:13.5px;font-weight:700;color:#FFFDF8;margin-top:3px;">Erbschaft &amp; International</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div data-screen-label="Fachgebiete-Laufband" style="background:#172641;padding:18px 0;overflow:hidden;">
+    <div style="display:flex;width:max-content;animation:v3marq 46s linear infinite;">
+      <div style="display:flex;align-items:center;gap:38px;padding-right:38px;">
+        <span style="font-family:'Newsreader',serif;font-style:italic;font-size:clamp(17px,1.5vw,21px);color:#C9CFDB;white-space:nowrap;">Jahresabschlüsse</span><span style="width:5px;height:5px;border-radius:9px;background:#D8B77A;flex-shrink:0;"></span>
+        <span style="font-family:'Newsreader',serif;font-style:italic;font-size:clamp(17px,1.5vw,21px);color:#C9CFDB;white-space:nowrap;">Erbschaft- &amp; Schenkungsteuer</span><span style="width:5px;height:5px;border-radius:9px;background:#D8B77A;flex-shrink:0;"></span>
+        <span style="font-family:'Newsreader',serif;font-style:italic;font-size:clamp(17px,1.5vw,21px);color:#C9CFDB;white-space:nowrap;">Internationales Steuerrecht</span><span style="width:5px;height:5px;border-radius:9px;background:#D8B77A;flex-shrink:0;"></span>
+        <span style="font-family:'Newsreader',serif;font-style:italic;font-size:clamp(17px,1.5vw,21px);color:#C9CFDB;white-space:nowrap;">Umstrukturierung</span><span style="width:5px;height:5px;border-radius:9px;background:#D8B77A;flex-shrink:0;"></span>
+        <span style="font-family:'Newsreader',serif;font-style:italic;font-size:clamp(17px,1.5vw,21px);color:#C9CFDB;white-space:nowrap;">Lohnbuchhaltung</span><span style="width:5px;height:5px;border-radius:9px;background:#D8B77A;flex-shrink:0;"></span>
+        <span style="font-family:'Newsreader',serif;font-style:italic;font-size:clamp(17px,1.5vw,21px);color:#C9CFDB;white-space:nowrap;">Steueroptimierung</span><span style="width:5px;height:5px;border-radius:9px;background:#D8B77A;flex-shrink:0;"></span>
+      </div>
+      <div style="display:flex;align-items:center;gap:38px;padding-right:38px;" aria-hidden="true">
+        <span style="font-family:'Newsreader',serif;font-style:italic;font-size:clamp(17px,1.5vw,21px);color:#C9CFDB;white-space:nowrap;">Jahresabschlüsse</span><span style="width:5px;height:5px;border-radius:9px;background:#D8B77A;flex-shrink:0;"></span>
+        <span style="font-family:'Newsreader',serif;font-style:italic;font-size:clamp(17px,1.5vw,21px);color:#C9CFDB;white-space:nowrap;">Erbschaft- &amp; Schenkungsteuer</span><span style="width:5px;height:5px;border-radius:9px;background:#D8B77A;flex-shrink:0;"></span>
+        <span style="font-family:'Newsreader',serif;font-style:italic;font-size:clamp(17px,1.5vw,21px);color:#C9CFDB;white-space:nowrap;">Internationales Steuerrecht</span><span style="width:5px;height:5px;border-radius:9px;background:#D8B77A;flex-shrink:0;"></span>
+        <span style="font-family:'Newsreader',serif;font-style:italic;font-size:clamp(17px,1.5vw,21px);color:#C9CFDB;white-space:nowrap;">Umstrukturierung</span><span style="width:5px;height:5px;border-radius:9px;background:#D8B77A;flex-shrink:0;"></span>
+        <span style="font-family:'Newsreader',serif;font-style:italic;font-size:clamp(17px,1.5vw,21px);color:#C9CFDB;white-space:nowrap;">Lohnbuchhaltung</span><span style="width:5px;height:5px;border-radius:9px;background:#D8B77A;flex-shrink:0;"></span>
+        <span style="font-family:'Newsreader',serif;font-style:italic;font-size:clamp(17px,1.5vw,21px);color:#C9CFDB;white-space:nowrap;">Steueroptimierung</span><span style="width:5px;height:5px;border-radius:9px;background:#D8B77A;flex-shrink:0;"></span>
+      </div>
+    </div>
+  </div>
+
+  <section id="zielgruppen" data-screen-label="Zielgruppen" style="background:#F7F3EA;padding:clamp(70px,8vw,120px) 0;">
+    <div style="width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(18px,4.5vw,72px);">
+      <div style="max-width:640px;margin-bottom:clamp(36px,4vw,58px);" data-reveal="0">
+        <span style="font-family:'Newsreader',serif;font-style:italic;font-size:17px;color:#8F6528;">Vier Wege in die Kanzlei</span>
+        <h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(30px,3.6vw,50px);line-height:1.06;letter-spacing:-.02em;margin:14px 0 0;color:#172641;text-wrap:pretty;">Wo stehen Sie? Dort fangen wir an.</h2>
+      </div>
+      <div style="border-top:1px solid rgba(23,38,65,.14);">
+        <sc-for list="{{ audiences }}" as="a" hint-placeholder-count="4">
+          <a href="#leistungen" data-reveal="{{ a.delay }}" style="display:flex;flex-wrap:wrap;align-items:baseline;gap:clamp(14px,3vw,44px);padding:clamp(22px,2.4vw,32px) clamp(10px,1.5vw,22px);border-bottom:1px solid rgba(23,38,65,.14);transition:background .4s,padding-left .4s;" style-hover="background:#FFFDF8;padding-left:34px;color:inherit;">
+            <span style="font-family:'Newsreader',serif;font-size:15px;color:#A9773A;flex:0 0 32px;">{{ a.no }}</span>
+            <span style="font-family:'Newsreader',serif;font-size:clamp(23px,2.4vw,34px);line-height:1.12;color:#172641;flex:1 1 240px;text-wrap:pretty;">{{ a.title }}</span>
+            <span style="font-size:15px;line-height:1.62;color:#59544A;flex:1 1 320px;text-wrap:pretty;">{{ a.text }}</span>
+            <span style="font-size:22px;color:#A9773A;flex:0 0 auto;">→</span>
+          </a>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="leistungen" data-screen-label="Leistungen" style="background:#FFFDF8;padding:clamp(70px,8vw,124px) 0;overflow:hidden;">
+    <div style="width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(18px,4.5vw,72px);">
+      <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:clamp(34px,4vw,56px);" data-reveal="0">
+        <div style="flex:1 1 440px;min-width:0;">
+          <span style="font-family:'Newsreader',serif;font-style:italic;font-size:17px;color:#8F6528;">Leistungen</span>
+          <h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(32px,4vw,58px);line-height:1.04;letter-spacing:-.02em;margin:14px 0 0;color:#172641;text-wrap:pretty;">Sieben Felder, eine Ansprechpartnerin.</h2>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;">
+          <span style="font-size:13.5px;color:#8B857A;">Ziehen oder blättern</span>
+          <button onClick="{{ prev }}" aria-label="Zurück" style="width:46px;height:46px;border-radius:2px;border:1px solid rgba(23,38,65,.2);background:transparent;cursor:pointer;font-size:16px;color:#172641;transition:background .3s,border-color .3s;" style-hover="border-color:#A9773A;background:rgba(169,119,58,.08);">←</button>
+          <button onClick="{{ next }}" aria-label="Weiter" style="width:46px;height:46px;border-radius:2px;border:1px solid rgba(23,38,65,.2);background:transparent;cursor:pointer;font-size:16px;color:#172641;transition:background .3s,border-color .3s;" style-hover="border-color:#A9773A;background:rgba(169,119,58,.08);">→</button>
+        </div>
+      </div>
+    </div>
+    <div ref="{{ railScrollRef }}" onPointerDown="{{ dragStart }}" style="display:flex;gap:clamp(14px,1.5vw,22px);overflow-x:auto;scroll-snap-type:x mandatory;padding:4px clamp(18px,4.5vw,72px) 28px;cursor:grab;scrollbar-width:none;">
+      <sc-for list="{{ services }}" as="s" hint-placeholder-count="4">
+        <article style="flex:0 0 min(84vw,368px);scroll-snap-align:start;background:#F7F3EA;border:1px solid #E6DECE;border-radius:3px;padding:clamp(24px,2.2vw,32px);display:flex;flex-direction:column;gap:14px;min-height:340px;transition:background .4s,border-color .4s;" style-hover="background:#FFFDF8;border-color:#A9773A;">
+          <span style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;">
+            <span style="font-family:'Newsreader',serif;font-size:15px;color:#A9773A;">{{ s.no }}</span>
+            <span style="font-family:'Newsreader',serif;font-style:italic;font-size:14px;color:#9A9384;">{{ s.tag }}</span>
+          </span>
+          <h3 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(22px,1.8vw,27px);line-height:1.14;margin:0;color:#172641;text-wrap:pretty;">{{ s.title }}</h3>
+          <p style="margin:0;font-size:15px;line-height:1.64;color:#59544A;text-wrap:pretty;">{{ s.text }}</p>
+          <ul style="list-style:none;margin:auto 0 0;padding:14px 0 0;border-top:1px solid rgba(23,38,65,.1);display:flex;flex-direction:column;gap:8px;">
+            <sc-for list="{{ s.items }}" as="it" hint-placeholder-count="3">
+              <li style="display:flex;gap:10px;font-size:14px;color:#172641;line-height:1.45;">
+                <span style="color:#A9773A;">·</span><span>{{ it }}</span>
+              </li>
+            </sc-for>
+          </ul>
+        </article>
+      </sc-for>
+      <article style="flex:0 0 min(84vw,320px);scroll-snap-align:start;background:#172641;border-radius:3px;padding:clamp(24px,2.2vw,32px);display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:340px;">
+        <span>
+          <h3 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(24px,2vw,30px);line-height:1.12;margin:0;color:#F7F3EA;text-wrap:pretty;">Ihr Fall ist nicht dabei?</h3>
+          <p style="margin:14px 0 0;font-size:15px;line-height:1.64;color:#B9C1D0;">Schildern Sie uns die Situation. Wir sagen offen, ob wir die richtige Kanzlei dafür sind.</p>
+        </span>
+        <a href="#kontakt" style="align-self:flex-start;padding:15px 26px;border-radius:2px;background:#D8B77A;color:#101B2E;font-size:15px;font-weight:700;transition:transform .3s cubic-bezier(.2,.8,.2,1);" style-hover="transform:translateY(-3px);color:#101B2E;">Sprechen Sie uns an</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="kanzlei" data-screen-label="Kanzlei" style="background:#172641;padding:clamp(76px,9vw,132px) 0;">
+    <div style="width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(18px,4.5vw,72px);">
+      <div style="display:flex;flex-wrap:wrap;gap:clamp(32px,4vw,72px);align-items:center;">
+        <div style="flex:1 1 320px;max-width:480px;min-width:0;" data-reveal="0">
+          <img src="../img/jasmina-portrait.png" alt="Jasmina Hodzic — Steuerberaterin, Wirtschaftsjuristin (LL.M., M.A.) in München" style="width:100%;height:auto;aspect-ratio:4/4.7;object-fit:cover;object-position:50% 20%;border-radius:3px;" />
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;">
+            <span style="padding:9px 14px;border:1px solid rgba(255,255,255,.18);border-radius:2px;font-size:13px;color:#C9CFDB;">Master of Laws (LL.M.)</span>
+            <span style="padding:9px 14px;border:1px solid rgba(255,255,255,.18);border-radius:2px;font-size:13px;color:#C9CFDB;">M.A. Taxation</span>
+            <span style="padding:9px 14px;border:1px solid rgba(216,183,122,.5);border-radius:2px;font-size:13px;color:#D8B77A;">Wirtschaftsjuristin</span>
+          </div>
+        </div>
+        <div style="flex:1 1 420px;min-width:0;" data-reveal="120">
+          <span style="font-family:'Newsreader',serif;font-style:italic;font-size:17px;color:#D8B77A;">Die Kanzlei</span>
+          <blockquote style="margin:18px 0 0;font-family:'Newsreader',serif;font-weight:300;font-size:clamp(26px,3.1vw,44px);line-height:1.16;letter-spacing:-.02em;color:#F7F3EA;text-wrap:pretty;">„Steuerrecht ist kein Selbstzweck. Es soll Ihnen Raum geben — für Ihr Unternehmen und für Ihre Familie.“</blockquote>
+          <p style="margin:26px 0 0;font-size:16.5px;line-height:1.72;color:#B9C1D0;max-width:56ch;text-wrap:pretty;">Ich bin Wirtschaftsjuristin und Steuerberaterin mit einem Master of Laws (LL.M.) sowie einem Master of Arts in Taxation. Meine Laufbahn führte mich durch kleine und mittelständische Kanzleien sowie eine internationale Steuer- und Wirtschaftsprüfungsgesellschaft.</p>
+          <p style="margin:16px 0 0;font-size:16.5px;line-height:1.72;color:#B9C1D0;max-width:56ch;text-wrap:pretty;">Mein Fokus liegt auf der Beratung von Unternehmen sowie auf Erbschaft- und Schenkungsteuer. Privatpersonen berate ich umfassend, insbesondere im internationalen Steuerrecht.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:1px;background:rgba(255,255,255,.14);margin-top:clamp(28px,3vw,40px);border-radius:3px;overflow:hidden;">
+            <sc-for list="{{ philosophy }}" as="p" hint-placeholder-count="4">
+              <div style="background:#1E2F4D;padding:22px 20px;display:flex;flex-direction:column;gap:8px;transition:background .4s;" style-hover="background:#26385A;">
+                <span style="font-family:'Newsreader',serif;font-style:italic;font-size:14px;color:#D8B77A;">{{ p.no }}</span>
+                <span style="font-size:15.5px;font-weight:600;color:#F7F3EA;">{{ p.title }}</span>
+                <span style="font-size:13.5px;line-height:1.6;color:#A8B2C4;text-wrap:pretty;">{{ p.text }}</span>
+              </div>
+            </sc-for>
+          </div>
+          <p style="margin:24px 0 0;font-size:15px;color:#D8B77A;">Beratung auf Deutsch, Bosnisch / Kroatisch / Serbisch und Englisch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="check" data-screen-label="Steuer-Schnellcheck" style="background:#F0EADC;padding:clamp(76px,9vw,132px) 0;">
+    <div style="width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(18px,4.5vw,72px);">
+      <div style="max-width:660px;margin-bottom:clamp(34px,4vw,54px);" data-reveal="0">
+        <span style="font-family:'Newsreader',serif;font-style:italic;font-size:17px;color:#8F6528;">Steuer-Schnellcheck</span>
+        <h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(32px,4vw,58px);line-height:1.04;letter-spacing:-.02em;margin:14px 0 0;color:#172641;text-wrap:pretty;">Drei Angaben. Ein klares Bild.</h2>
+        <p style="margin:18px 0 0;font-size:16.5px;line-height:1.66;color:#59544A;text-wrap:pretty;">Sie sehen sofort, welche Bausteine zu Ihrer Situation passen und wo typischerweise Gestaltungsspielraum liegt.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(16px,1.8vw,26px);align-items:start;" data-reveal="80">
+        <div style="background:#FFFDF8;border:1px solid #E6DECE;border-radius:3px;padding:clamp(24px,2.6vw,38px);display:flex;flex-direction:column;gap:30px;">
+          <div>
+            <span style="display:block;font-family:'Newsreader',serif;font-style:italic;font-size:15px;color:#8F6528;margin-bottom:14px;">Erstens — Ihre Situation</span>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,132px),1fr));gap:8px;">
+              <sc-for list="{{ forms }}" as="f" hint-placeholder-count="4">
+                <button onClick="{{ f.pick }}" style="padding:15px 14px;border-radius:2px;border:1px solid {{ f.border }};background:{{ f.bg }};color:{{ f.fg }};font-size:14.5px;font-weight:600;cursor:pointer;text-align:left;line-height:1.3;transition:border-color .3s,background .3s,color .3s;">{{ f.label }}</button>
+              </sc-for>
+            </div>
+          </div>
+          <div>
+            <div style="display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:12px;">
+              <span style="font-family:'Newsreader',serif;font-style:italic;font-size:15px;color:#8F6528;">Zweitens — {{ volumeLabel }}</span>
+              <span style="font-family:'Newsreader',serif;font-size:28px;color:#172641;line-height:1;">{{ umsatzText }}</span>
+            </div>
+            <input type="range" min="20000" max="3000000" step="10000" value="{{ umsatz }}" onChange="{{ setUmsatz }}" onInput="{{ setUmsatz }}" aria-label="Volumen" style="width:100%;height:26px;cursor:pointer;background:transparent;" />
+            <div style="display:flex;justify-content:space-between;font-size:12.5px;color:#8B857A;">
+              <span>20.000 €</span><span>3.000.000 €</span>
+            </div>
+          </div>
+          <div>
+            <span style="display:block;font-family:'Newsreader',serif;font-style:italic;font-size:15px;color:#8F6528;margin-bottom:14px;">Drittens — trifft auf Sie zu</span>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;">
+              <sc-for list="{{ flagList }}" as="fl" hint-placeholder-count="4">
+                <button onClick="{{ fl.toggle }}" style="display:inline-flex;align-items:center;gap:9px;padding:12px 16px;border-radius:2px;border:1px solid {{ fl.border }};background:{{ fl.bg }};color:{{ fl.fg }};font-size:14px;font-weight:600;cursor:pointer;transition:border-color .3s,background .3s,color .3s;">
+                  <span style="width:15px;height:15px;border-radius:2px;border:1px solid {{ fl.boxBorder }};background:{{ fl.boxBg }};display:grid;place-items:center;font-size:10px;color:#FFFDF8;flex-shrink:0;">{{ fl.mark }}</span>
+                  {{ fl.label }}
+                </button>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+        <div style="background:#172641;border-radius:3px;padding:clamp(24px,2.6vw,38px);color:#F7F3EA;">
+          <div style="display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.16);">
+            <span style="font-family:'Newsreader',serif;font-style:italic;font-size:16px;color:#D8B77A;">Ihr Ergebnis</span>
+            <span style="font-size:13.5px;color:#A8B2C4;">{{ profileLabel }}</span>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:20px;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.16);">
+            <span style="display:flex;flex-direction:column;gap:8px;">
+              <span style="font-size:12.5px;color:#A8B2C4;">Gestaltungsspielraum p. a.</span>
+              <span style="font-family:'Newsreader',serif;font-size:clamp(27px,3vw,38px);line-height:1;color:#D8B77A;">{{ potentialText }}</span>
+            </span>
+            <span style="display:flex;flex-direction:column;gap:8px;">
+              <span style="font-size:12.5px;color:#A8B2C4;">Aufwand, den wir übernehmen</span>
+              <span style="font-family:'Newsreader',serif;font-size:clamp(27px,3vw,38px);line-height:1;color:#F7F3EA;">{{ hoursText }}</span>
+            </span>
+          </div>
+          <div style="padding:22px 0 0;">
+            <span style="display:block;font-size:12.5px;color:#A8B2C4;margin-bottom:14px;">Empfohlene Bausteine</span>
+            <div style="display:flex;flex-direction:column;gap:9px;">
+              <sc-for list="{{ modules }}" as="m" hint-placeholder-count="4">
+                <div style="display:flex;align-items:flex-start;gap:12px;padding:13px 15px;border-radius:2px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);">
+                  <span style="color:#D8B77A;font-size:13px;flex-shrink:0;line-height:1.5;">✓</span>
+                  <span style="display:flex;flex-direction:column;gap:3px;">
+                    <span style="font-size:14.5px;font-weight:600;line-height:1.3;color:#F7F3EA;">{{ m.title }}</span>
+                    <span style="font-size:13px;color:#A8B2C4;line-height:1.5;">{{ m.why }}</span>
+                  </span>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+          <button onClick="{{ prefill }}" style="width:100%;margin-top:22px;padding:17px 24px;border-radius:2px;border:none;background:#D8B77A;color:#101B2E;font-size:15.5px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;transition:transform .3s cubic-bezier(.2,.8,.2,1),background .3s;" style-hover="transform:translateY(-2px);background:#E7CB97;">Ergebnis im Erstgespräch besprechen <span>→</span></button>
+          <p style="margin:14px 0 0;font-size:11.5px;line-height:1.55;color:#93A0B4;">Unverbindliche Orientierung auf Basis Ihrer Angaben — keine steuerliche Beratung im Sinne des StBerG. Die individuelle Prüfung erfolgt im Mandat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Zahlen" style="background:#F7F3EA;padding:clamp(56px,6vw,90px) 0;">
+    <div style="width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(18px,4.5vw,72px);">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:clamp(20px,2.4vw,38px);" data-reveal="0">
+        <div style="border-top:2px solid #172641;padding-top:20px;">
+          <div style="font-family:'Newsreader',serif;font-size:clamp(42px,4.6vw,64px);line-height:1;color:#172641;"><span data-count="10">10</span></div>
+          <div style="font-size:15px;font-weight:600;margin-top:10px;color:#172641;">Jahre Erfahrung</div>
+          <div style="font-size:13.5px;color:#8B857A;margin-top:5px;line-height:1.55;">Ausgewiesene Steuerexpertise.</div>
+        </div>
+        <div style="border-top:2px solid #172641;padding-top:20px;">
+          <div style="font-family:'Newsreader',serif;font-size:clamp(42px,4.6vw,64px);line-height:1;color:#172641;"><span data-count="200" data-suffix="+">200+</span></div>
+          <div style="font-size:15px;font-weight:600;margin-top:10px;color:#172641;">Mandanten</div>
+          <div style="font-size:13.5px;color:#8B857A;margin-top:5px;line-height:1.55;">Vom Handwerksbetrieb bis zur GmbH-Gruppe.</div>
+        </div>
+        <div style="border-top:2px solid #172641;padding-top:20px;">
+          <div style="font-family:'Newsreader',serif;font-size:clamp(42px,4.6vw,64px);line-height:1;color:#172641;"><span data-count="7" data-suffix="+">7+</span></div>
+          <div style="font-size:15px;font-weight:600;margin-top:10px;color:#172641;">Expertinnen &amp; Experten</div>
+          <div style="font-size:13.5px;color:#8B857A;margin-top:5px;line-height:1.55;">Ein engagiertes Team im Rücken.</div>
+        </div>
+        <div style="border-top:2px solid #A9773A;padding-top:20px;">
+          <div style="font-family:'Newsreader',serif;font-size:clamp(42px,4.6vw,64px);line-height:1;color:#8F6528;">4,8</div>
+          <div style="font-size:15px;font-weight:600;margin-top:10px;color:#172641;">Google-Bewertung</div>
+          <div style="font-size:13.5px;color:#8B857A;margin-top:5px;line-height:1.55;">Aus den Rezensionen unserer Mandanten.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ablauf" data-screen-label="Ablauf" style="background:#FFFDF8;padding:clamp(70px,8vw,124px) 0;">
+    <div style="width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(18px,4.5vw,72px);">
+      <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:clamp(34px,4vw,56px);" data-reveal="0">
+        <div style="flex:1 1 420px;min-width:0;">
+          <span style="font-family:'Newsreader',serif;font-style:italic;font-size:17px;color:#8F6528;">Ihr Weg zu uns</span>
+          <h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(32px,4vw,58px);line-height:1.04;letter-spacing:-.02em;margin:14px 0 0;color:#172641;text-wrap:pretty;">In vier Schritten entlastet.</h2>
+        </div>
+        <p style="flex:0 1 340px;margin:0;font-size:15.5px;line-height:1.66;color:#59544A;text-wrap:pretty;">Auch der Wechsel ist unkompliziert: Wir übernehmen die Kommunikation mit Vorberater und Finanzamt.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:clamp(16px,2vw,28px);">
+        <sc-for list="{{ steps }}" as="st" hint-placeholder-count="4">
+          <div data-reveal="{{ st.delay }}" style="position:relative;padding-top:26px;border-top:1px solid rgba(23,38,65,.18);display:flex;flex-direction:column;gap:12px;min-height:230px;">
+            <span style="position:absolute;top:-6px;left:0;width:10px;height:10px;border-radius:9px;background:#A9773A;"></span>
+            <span style="font-family:'Newsreader',serif;font-style:italic;font-size:15px;color:#8F6528;">Schritt {{ st.no }}</span>
+            <h3 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(21px,1.9vw,27px);line-height:1.14;margin:0;color:#172641;">{{ st.title }}</h3>
+            <p style="margin:0;font-size:15px;line-height:1.64;color:#59544A;text-wrap:pretty;">{{ st.text }}</p>
+            <span style="margin-top:auto;font-size:13px;color:#8B857A;">{{ st.meta }}</span>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="digital" data-screen-label="Digitale Kanzlei" style="background:#F0EADC;padding:clamp(70px,8vw,124px) 0;overflow:hidden;">
+    <div style="width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(18px,4.5vw,72px);">
+      <div style="display:flex;flex-wrap:wrap;gap:clamp(32px,4vw,72px);align-items:center;">
+        <div style="flex:1 1 400px;min-width:0;" data-reveal="0">
+          <span style="font-family:'Newsreader',serif;font-style:italic;font-size:17px;color:#8F6528;">Digitale Kanzlei</span>
+          <h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(32px,4vw,56px);line-height:1.04;letter-spacing:-.02em;margin:14px 0 0;color:#172641;text-wrap:pretty;">Papierlos. Ortsunabhängig. Nachvollziehbar.</h2>
+          <p style="margin:22px 0 0;font-size:16.5px;line-height:1.7;color:#59544A;max-width:52ch;text-wrap:pretty;">Belege laden Sie hoch, wann es Ihnen passt. Die Buchhaltung läuft cloudbasiert, Auswertungen sind jederzeit einsehbar, Termine finden online oder in der Kanzlei statt.</p>
+          <div style="margin-top:clamp(26px,3vw,38px);border-top:1px solid rgba(23,38,65,.14);">
+            <sc-for list="{{ digital }}" as="d" hint-placeholder-count="3">
+              <div style="padding:20px 0;border-bottom:1px solid rgba(23,38,65,.14);display:flex;align-items:flex-start;gap:16px;">
+                <span style="font-family:'Newsreader',serif;font-style:italic;font-size:15px;color:#A9773A;flex:0 0 28px;">{{ d.no }}</span>
+                <span style="display:flex;flex-direction:column;gap:5px;">
+                  <span style="font-size:16px;font-weight:600;color:#172641;">{{ d.title }}</span>
+                  <span style="font-size:14.5px;line-height:1.6;color:#59544A;text-wrap:pretty;">{{ d.text }}</span>
+                </span>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+        <div style="flex:1 1 330px;min-width:0;display:flex;justify-content:center;" data-reveal="120">
+          <div onMouseMove="{{ tilt }}" onMouseLeave="{{ untilt }}" style="width:100%;max-width:420px;border-radius:3px;background:#FFFDF8;border:1px solid #E6DECE;padding:20px;box-shadow:0 40px 70px -40px rgba(23,38,65,.35);transform:perspective(1300px) rotateY(-8deg) rotateX(3deg);transition:transform .6s cubic-bezier(.2,.8,.2,1),box-shadow .6s;transform-style:preserve-3d;">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:16px;border-bottom:1px solid #E6DECE;">
+              <span style="font-family:'Newsreader',serif;font-size:16px;color:#172641;">Mandantenportal</span>
+              <span style="font-size:12px;color:#8F6528;">verschlüsselt</span>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:7px;padding:14px 0 4px;">
+              <sc-for list="{{ portalRows }}" as="r" hint-placeholder-count="4">
+                <div style="display:flex;align-items:center;gap:12px;padding:12px 13px;border-radius:2px;background:#F7F3EA;border:1px solid #EBE3D4;">
+                  <span style="width:22px;height:22px;border-radius:2px;background:rgba(169,119,58,.16);display:grid;place-items:center;font-size:10px;color:#8F6528;flex-shrink:0;">▤</span>
+                  <span style="flex:1;min-width:0;">
+                    <span style="display:block;font-size:13px;font-weight:600;color:#172641;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">{{ r.name }}</span>
+                    <span style="display:block;font-size:11.5px;color:#8B857A;margin-top:2px;">{{ r.meta }}</span>
+                  </span>
+                  <span style="font-size:11.5px;color:{{ r.color }};flex-shrink:0;">{{ r.status }}</span>
+                </div>
+              </sc-for>
+            </div>
+            <div style="margin-top:12px;padding:14px;border-radius:2px;background:#172641;">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;color:#D8B77A;">
+                <span>USt-Voranmeldung Q3</span><span>84 %</span>
+              </div>
+              <div style="height:4px;border-radius:9px;background:rgba(255,255,255,.16);margin-top:10px;overflow:hidden;">
+                <div style="width:84%;height:100%;background:#D8B77A;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="karriere" data-screen-label="Karriere" style="background:#172641;padding:clamp(70px,8vw,124px) 0;">
+    <div style="width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(18px,4.5vw,72px);">
+      <div style="display:flex;flex-wrap:wrap;gap:clamp(32px,4vw,72px);align-items:flex-start;">
+        <div style="flex:1 1 400px;min-width:0;" data-reveal="0">
+          <span style="font-family:'Newsreader',serif;font-style:italic;font-size:17px;color:#D8B77A;">Karriere</span>
+          <h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(32px,4vw,58px);line-height:1.04;letter-spacing:-.02em;margin:14px 0 0;color:#F7F3EA;text-wrap:pretty;">Werden Sie Teil des Teams.</h2>
+          <p style="margin:20px 0 0;font-size:16.5px;line-height:1.7;color:#B9C1D0;max-width:50ch;text-wrap:pretty;">Wir wachsen — und suchen Menschen, die Steuerrecht genauso spannend finden wie wir. Kleine Kanzlei, kurze Wege, anspruchsvolle Mandate.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;">
+            <sc-for list="{{ roles }}" as="r" hint-placeholder-count="4">
+              <span style="padding:11px 16px;border-radius:2px;border:1px solid rgba(216,183,122,.4);font-size:14px;color:#E3E7EE;">{{ r }}</span>
+            </sc-for>
+          </div>
+          <a href="mailto:info@steuerberaterin-hodzic.de?subject=Bewerbung" style="display:inline-flex;align-items:center;gap:10px;margin-top:28px;padding:17px 28px;border-radius:2px;background:#D8B77A;color:#101B2E;font-size:15.5px;font-weight:700;transition:transform .3s cubic-bezier(.2,.8,.2,1);" style-hover="transform:translateY(-3px);color:#101B2E;">Unverbindlich bewerben <span>→</span></a>
+          <p style="margin:14px 0 0;font-size:13px;color:#93A0B4;">Initiativbewerbungen jederzeit willkommen — kurze Nachricht genügt, kein Anschreiben nötig.</p>
+        </div>
+        <div style="flex:1 1 320px;min-width:0;" data-reveal="120">
+          <sc-for list="{{ careerPerks }}" as="p" hint-placeholder-count="3">
+            <div style="padding:22px 0;border-top:1px solid rgba(255,255,255,.16);display:flex;flex-direction:column;gap:7px;">
+              <span style="font-size:16px;font-weight:600;color:#F7F3EA;">{{ p.title }}</span>
+              <span style="font-size:14.5px;line-height:1.6;color:#A8B2C4;text-wrap:pretty;">{{ p.text }}</span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Bewertungen" style="background:#F7F3EA;padding:clamp(60px,7vw,100px) 0;">
+    <div style="width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(18px,4.5vw,72px);">
+      <div style="display:flex;flex-wrap:wrap;gap:clamp(28px,3.4vw,56px);align-items:center;justify-content:space-between;" data-reveal="0">
+        <div style="flex:1 1 340px;min-width:0;">
+          <span style="font-family:'Newsreader',serif;font-style:italic;font-size:17px;color:#8F6528;">Mandantenstimmen</span>
+          <h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(28px,3.4vw,46px);line-height:1.08;letter-spacing:-.02em;margin:14px 0 0;color:#172641;text-wrap:pretty;">4,8 von 5 Sternen bei Google.</h2>
+          <p style="margin:16px 0 0;font-size:16px;line-height:1.66;color:#59544A;max-width:46ch;text-wrap:pretty;">Was Mandanten am häufigsten nennen: schnelle Erreichbarkeit, verständliche Erklärungen und Fristen, die gehalten werden.</p>
+          <a href="https://www.google.com/maps/place/M%C3%BChlthaler+Str.+91c,+81475+M%C3%BCnchen" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-size:15px;font-weight:600;color:#8F6528;border-bottom:1px solid rgba(143,101,40,.4);padding-bottom:3px;">Rezensionen auf Google lesen ↗</a>
+        </div>
+        <div style="flex:0 1 320px;min-width:0;display:flex;flex-direction:column;gap:10px;">
+          <div style="padding:24px;border-radius:3px;background:#172641;display:flex;align-items:center;gap:14px;">
+            <span style="font-family:'Newsreader',serif;font-size:46px;line-height:1;color:#D8B77A;">4,8</span>
+            <span style="display:flex;flex-direction:column;gap:5px;">
+              <span style="letter-spacing:.16em;color:#D8B77A;font-size:14px;">★★★★★</span>
+              <span style="font-size:12.5px;color:#A8B2C4;">Google Rezensionen</span>
+            </span>
+          </div>
+          <div style="padding:18px 20px;border-radius:3px;border:1px dashed rgba(23,38,65,.24);background:repeating-linear-gradient(135deg,rgba(23,38,65,.05) 0 8px,rgba(23,38,65,0) 8px 16px);">
+            <div style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#7A5C28;">Platzhalter</div>
+            <div style="font-size:13px;line-height:1.6;color:#6B6455;margin-top:7px;">3 echte Google-Rezensionen (Zitat, Vorname, Datum) hier einsetzen — wirkt stärker als jeder Werbetext.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" data-screen-label="FAQ" style="background:#FFFDF8;padding:clamp(70px,8vw,124px) 0;">
+    <div style="width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(18px,4.5vw,72px);">
+      <div style="display:flex;flex-wrap:wrap;gap:clamp(32px,4vw,72px);align-items:flex-start;">
+        <div style="flex:1 1 300px;max-width:400px;min-width:0;position:sticky;top:112px;" data-reveal="0">
+          <span style="font-family:'Newsreader',serif;font-style:italic;font-size:17px;color:#8F6528;">Häufige Fragen</span>
+          <h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(30px,3.6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:14px 0 0;color:#172641;text-wrap:pretty;">Das fragen Mandanten vor dem ersten Termin.</h2>
+          <p style="margin:18px 0 0;font-size:16px;line-height:1.66;color:#59544A;">Ihre Frage fehlt? Rufen Sie an — <a href="tel:+498954199094" style="color:#8F6528;font-weight:600;border-bottom:1px solid rgba(143,101,40,.4);">089 541 990 940</a>.</p>
+        </div>
+        <div style="flex:1 1 440px;min-width:0;border-top:1px solid rgba(23,38,65,.16);">
+          <sc-for list="{{ faqs }}" as="q" hint-placeholder-count="6">
+            <div style="border-bottom:1px solid rgba(23,38,65,.16);">
+              <button onClick="{{ q.toggle }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:24px 2px;background:transparent;border:none;cursor:pointer;text-align:left;color:#172641;transition:color .3s;" style-hover="color:#8F6528;">
+                <span style="font-family:'Newsreader',serif;font-size:clamp(19px,1.7vw,24px);line-height:1.26;text-wrap:pretty;">{{ q.q }}</span>
+                <span style="font-size:20px;color:#A9773A;flex-shrink:0;">{{ q.sign }}</span>
+              </button>
+              <sc-if value="{{ q.open }}" hint-placeholder-val="{{ false }}">
+                <p style="margin:0;padding:0 42px 26px 2px;font-size:16px;line-height:1.74;color:#59544A;animation:v3fade .45s ease both;text-wrap:pretty;">{{ q.a }}</p>
+              </sc-if>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="aktuelles" data-screen-label="Aktuelles" style="background:#F0EADC;padding:clamp(62px,7vw,104px) 0;">
+    <div style="width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(18px,4.5vw,72px);">
+      <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:clamp(28px,3.4vw,46px);" data-reveal="0">
+        <div style="flex:1 1 420px;min-width:0;">
+          <span style="font-family:'Newsreader',serif;font-style:italic;font-size:17px;color:#7A5C28;">Aktuelles aus dem Steuerrecht</span>
+          <h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(28px,3.4vw,48px);line-height:1.06;letter-spacing:-.02em;margin:14px 0 0;color:#172641;text-wrap:pretty;">Änderungen erklärt, bevor sie Sie treffen.</h2>
+        </div>
+        <a href="#kontakt" style="font-size:15px;font-weight:600;color:#7A5C28;border-bottom:1px solid rgba(122,92,40,.4);padding-bottom:3px;">Alle Beiträge →</a>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:clamp(14px,1.6vw,22px);">
+        <sc-for list="{{ newsSlots }}" as="n" hint-placeholder-count="3">
+          <article data-reveal="60" style="background:#FFFDF8;border:1px solid #E6DECE;border-radius:3px;overflow:hidden;display:flex;flex-direction:column;">
+            <div style="height:120px;background:repeating-linear-gradient(135deg,rgba(23,38,65,.06) 0 10px,rgba(23,38,65,0) 10px 20px);border-bottom:1px solid #E6DECE;display:grid;place-items:center;">
+              <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#6B6455;">Beitragsbild</span>
+            </div>
+            <div style="padding:20px;display:flex;flex-direction:column;gap:10px;flex:1;">
+              <span style="font-family:'Newsreader',serif;font-style:italic;font-size:15px;color:#7A5C28;">{{ n.cat }}</span>
+              <span style="font-size:13.5px;line-height:1.62;color:#6B6455;">{{ n.hint }}</span>
+            </div>
+          </article>
+        </sc-for>
+        <div data-reveal="140" style="background:#172641;border-radius:3px;padding:24px;display:flex;flex-direction:column;gap:12px;justify-content:center;">
+          <span style="font-family:'Newsreader',serif;font-style:italic;font-size:15px;color:#D8B77A;">Newsletter</span>
+          <span style="font-family:'Newsreader',serif;font-size:25px;line-height:1.16;color:#F7F3EA;text-wrap:pretty;">Steuer-Update, einmal im Monat.</span>
+          <span style="font-size:13.5px;line-height:1.6;color:#A8B2C4;">Fristen, Gesetzesänderungen und Gestaltungstipps — kompakt, ohne Fachchinesisch.</span>
+          <span style="display:flex;gap:8px;margin-top:6px;">
+            <input type="email" placeholder="E-Mail-Adresse" aria-label="E-Mail für Newsletter" style="flex:1;min-width:0;padding:13px 14px;border-radius:2px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:#F7F3EA;font-size:14px;outline:none;transition:border-color .25s;" style-focus="border-color:#D8B77A;" />
+            <button style="padding:13px 18px;border-radius:2px;border:none;background:#D8B77A;color:#101B2E;font-size:14px;font-weight:700;cursor:pointer;flex-shrink:0;">Abo</button>
+          </span>
+          <span style="font-size:11.5px;color:#93A0B4;line-height:1.5;">Abmeldung jederzeit möglich. Es gilt unsere Datenschutzerklärung.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt" data-screen-label="Kontakt" style="background:#F7F3EA;padding:clamp(70px,8vw,130px) 0;">
+    <div style="width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(18px,4.5vw,72px);">
+      <div style="max-width:740px;margin-bottom:clamp(36px,4vw,58px);" data-reveal="0">
+        <span style="font-family:'Newsreader',serif;font-style:italic;font-size:17px;color:#8F6528;">Kontakt</span>
+        <h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(36px,5vw,72px);line-height:1;letter-spacing:-.025em;margin:14px 0 0;color:#172641;text-wrap:pretty;">Zusammen sind wir besser.</h2>
+        <p style="margin:20px 0 0;font-size:17px;line-height:1.66;color:#59544A;max-width:56ch;text-wrap:pretty;">Erstgespräch kostenlos und unverbindlich — telefonisch, per Video oder in der Kanzlei in München-Solln. Antwort in der Regel innerhalb eines Arbeitstages.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:clamp(16px,2vw,28px);align-items:start;">
+        <div style="background:#FFFDF8;border:1px solid #E6DECE;border-radius:3px;padding:clamp(24px,2.6vw,40px);" data-reveal="60">
+          <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+            <div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start;padding:18px 0;">
+              <span style="width:52px;height:52px;border-radius:2px;background:#172641;display:grid;place-items:center;font-size:20px;color:#D8B77A;">✓</span>
+              <h3 style="font-family:'Newsreader',serif;font-weight:400;font-size:31px;line-height:1.12;margin:0;color:#172641;">Vielen Dank für Ihre Nachricht.</h3>
+              <p style="margin:0;font-size:16px;line-height:1.7;color:#59544A;">Wir melden uns innerhalb eines Arbeitstages. Dringend? Rufen Sie uns unter <strong>089 541 990 940</strong> an.</p>
+              <button onClick="{{ reset }}" style="margin-top:6px;padding:13px 22px;border-radius:2px;border:1px solid rgba(23,38,65,.22);background:transparent;font-size:14.5px;font-weight:600;cursor:pointer;color:#172641;">Weitere Nachricht senden</button>
+            </div>
+          </sc-if>
+          <sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+            <form onSubmit="{{ submit }}" style="display:flex;flex-direction:column;gap:15px;">
+              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:14px;">
+                <label style="display:flex;flex-direction:column;gap:7px;">
+                  <span style="font-size:13px;color:#6B6455;">Name*</span>
+                  <input required="required" type="text" value="{{ fName }}" onChange="{{ setName }}" style="padding:14px 15px;border-radius:2px;border:1px solid #DFD7C6;background:#F7F3EA;font-size:15px;outline:none;transition:border-color .25s,box-shadow .25s;" style-focus="border-color:#A9773A;box-shadow:0 0 0 3px rgba(169,119,58,.18);" />
+                </label>
+                <label style="display:flex;flex-direction:column;gap:7px;">
+                  <span style="font-size:13px;color:#6B6455;">E-Mail*</span>
+                  <input required="required" type="email" value="{{ fMail }}" onChange="{{ setMail }}" style="padding:14px 15px;border-radius:2px;border:1px solid #DFD7C6;background:#F7F3EA;font-size:15px;outline:none;transition:border-color .25s,box-shadow .25s;" style-focus="border-color:#A9773A;box-shadow:0 0 0 3px rgba(169,119,58,.18);" />
+                </label>
+              </div>
+              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:14px;">
+                <label style="display:flex;flex-direction:column;gap:7px;">
+                  <span style="font-size:13px;color:#6B6455;">Telefon</span>
+                  <input type="tel" value="{{ fTel }}" onChange="{{ setTel }}" style="padding:14px 15px;border-radius:2px;border:1px solid #DFD7C6;background:#F7F3EA;font-size:15px;outline:none;transition:border-color .25s,box-shadow .25s;" style-focus="border-color:#A9773A;box-shadow:0 0 0 3px rgba(169,119,58,.18);" />
+                </label>
+                <label style="display:flex;flex-direction:column;gap:7px;">
+                  <span style="font-size:13px;color:#6B6455;">Firma</span>
+                  <input type="text" value="{{ fFirma }}" onChange="{{ setFirma }}" style="padding:14px 15px;border-radius:2px;border:1px solid #DFD7C6;background:#F7F3EA;font-size:15px;outline:none;transition:border-color .25s,box-shadow .25s;" style-focus="border-color:#A9773A;box-shadow:0 0 0 3px rgba(169,119,58,.18);" />
+                </label>
+              </div>
+              <label style="display:flex;flex-direction:column;gap:7px;">
+                <span style="font-size:13px;color:#6B6455;">Anliegen</span>
+                <select value="{{ fThema }}" onChange="{{ setThema }}" style="padding:14px 15px;border-radius:2px;border:1px solid #DFD7C6;background:#F7F3EA;font-size:15px;outline:none;cursor:pointer;">
+                  <option>Erstgespräch / neues Mandat</option>
+                  <option>Steuererklärung Privatperson</option>
+                  <option>Laufende Buchhaltung &amp; Lohn</option>
+                  <option>Jahresabschluss</option>
+                  <option>Erbschaft- / Schenkungsteuer</option>
+                  <option>Internationales Steuerrecht</option>
+                  <option>Umstrukturierung / Umwandlung</option>
+                  <option>Kanzleiwechsel</option>
+                </select>
+              </label>
+              <label style="display:flex;flex-direction:column;gap:7px;">
+                <span style="font-size:13px;color:#6B6455;">Nachricht</span>
+                <textarea rows="4" value="{{ fMsg }}" onChange="{{ setMsg }}" placeholder="Kurz zu Ihrer Situation …" style="padding:14px 15px;border-radius:2px;border:1px solid #DFD7C6;background:#F7F3EA;font-size:15px;line-height:1.6;outline:none;resize:vertical;transition:border-color .25s,box-shadow .25s;" style-focus="border-color:#A9773A;box-shadow:0 0 0 3px rgba(169,119,58,.18);"></textarea>
+              </label>
+              <label style="display:flex;align-items:flex-start;gap:11px;font-size:13px;line-height:1.6;color:#6B6455;cursor:pointer;">
+                <input required="required" type="checkbox" style="width:17px;height:17px;margin-top:2px;accent-color:#172641;flex-shrink:0;cursor:pointer;" />
+                <span>Ich habe die <a href="#datenschutz" style="color:#8F6528;font-weight:600;">Datenschutzerklärung</a> gelesen und willige in die Verarbeitung meiner Daten zur Bearbeitung meiner Anfrage ein.</span>
+              </label>
+              <button type="submit" style="margin-top:4px;padding:18px 26px;border-radius:2px;border:none;background:#172641;color:#F7F3EA;font-size:16px;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;transition:transform .3s cubic-bezier(.2,.8,.2,1),background .3s;" style-hover="transform:translateY(-2px);background:#A9773A;">Nachricht absenden <span>→</span></button>
+            </form>
+          </sc-if>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:clamp(14px,1.6vw,20px);" data-reveal="140">
+          <div style="background:#172641;border-radius:3px;padding:clamp(24px,2.4vw,34px);display:flex;flex-direction:column;gap:22px;">
+            <a href="tel:+498954199094" style="display:flex;flex-direction:column;gap:4px;">
+              <span style="font-size:12.5px;color:#A8B2C4;">Telefon</span>
+              <span style="font-family:'Newsreader',serif;font-size:26px;color:#F7F3EA;">+49 (0) 89 541 990 940</span>
+            </a>
+            <a href="mailto:info@steuerberaterin-hodzic.de" style="display:flex;flex-direction:column;gap:4px;">
+              <span style="font-size:12.5px;color:#A8B2C4;">E-Mail</span>
+              <span style="font-size:16px;font-weight:600;color:#F7F3EA;word-break:break-all;">info@steuerberaterin-hodzic.de</span>
+            </a>
+            <div style="display:flex;flex-direction:column;gap:4px;">
+              <span style="font-size:12.5px;color:#A8B2C4;">Kanzlei</span>
+              <span style="font-size:16px;font-weight:600;color:#F7F3EA;line-height:1.5;">Mühlthaler Str. 91c<br />81475 München</span>
+            </div>
+            <div style="padding-top:20px;border-top:1px solid rgba(255,255,255,.16);display:flex;flex-direction:column;gap:9px;">
+              <span style="font-family:'Newsreader',serif;font-style:italic;font-size:15px;color:#D8B77A;">Öffnungszeiten</span>
+              <span style="display:flex;justify-content:space-between;gap:16px;font-size:14.5px;color:#E3E7EE;"><span>Montag – Donnerstag</span><span>09:00 – 16:00</span></span>
+              <span style="display:flex;justify-content:space-between;gap:16px;font-size:14.5px;color:#E3E7EE;"><span>Freitag</span><span>09:00 – 13:00</span></span>
+              <span style="font-size:13px;color:#93A0B4;">Termine außerhalb der Zeiten nach Vereinbarung.</span>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/place/M%C3%BChlthaler+Str.+91c,+81475+M%C3%BCnchen" target="_blank" rel="noopener" style="position:relative;display:block;border:1px dashed rgba(23,38,65,.24);border-radius:3px;min-height:180px;overflow:hidden;background:repeating-linear-gradient(135deg,rgba(23,38,65,.05) 0 10px,rgba(23,38,65,0) 10px 20px);">
+            <span style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:24px;">
+              <span style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#7A5C28;">Kartenausschnitt</span>
+              <span style="font-size:13.5px;line-height:1.6;color:#6B6455;max-width:34ch;">Google-Maps-Einbettung München-Solln, Mühlthaler Str. 91c — hier einsetzen</span>
+              <span style="font-size:14px;font-weight:700;color:#172641;">Route öffnen ↗</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer data-screen-label="Footer" style="background:#101B2E;padding:clamp(52px,6vw,84px) 0 30px;">
+    <div style="width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(18px,4.5vw,72px);">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:clamp(18px,2vw,28px);padding-bottom:clamp(34px,4vw,52px);border-bottom:1px solid rgba(255,255,255,.14);">
+        <sc-for list="{{ trust }}" as="t" hint-placeholder-count="4">
+          <div style="display:flex;flex-direction:column;gap:5px;">
+            <span style="font-size:14px;font-weight:600;color:#F7F3EA;">{{ t.label }}</span>
+            <span style="font-size:13px;line-height:1.55;color:#8E99AC;">{{ t.text }}</span>
+          </div>
+        </sc-for>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:clamp(26px,3vw,48px);padding:clamp(34px,4vw,52px) 0;border-bottom:1px solid rgba(255,255,255,.14);">
+        <div>
+          <span style="font-family:'Newsreader',serif;font-size:26px;color:#F7F3EA;">Hodzic</span>
+          <p style="margin:14px 0 0;font-family:'Newsreader',serif;font-style:italic;font-size:20px;line-height:1.3;color:#D8B77A;">Steuer leicht gemacht.</p>
+          <p style="margin:12px 0 0;font-size:14px;line-height:1.65;color:#8E99AC;max-width:32ch;">Erfolg entsteht durch klare Steuerstrategien — Ihr Weg zu stressfreien Steuern.</p>
+          <div style="display:flex;gap:16px;margin-top:20px;">
+            <a href="https://www.facebook.com/SteuerberaterinJasminaHodzic/" target="_blank" rel="noopener" style="font-size:13.5px;color:#B9C1D0;transition:color .25s;" style-hover="color:#D8B77A;">Facebook</a>
+            <a href="https://www.instagram.com/steuerberaterinjasmina/" target="_blank" rel="noopener" style="font-size:13.5px;color:#B9C1D0;transition:color .25s;" style-hover="color:#D8B77A;">Instagram</a>
+            <a href="https://www.tiktok.com/@steuerberaterinjasmina" target="_blank" rel="noopener" style="font-size:13.5px;color:#B9C1D0;transition:color .25s;" style-hover="color:#D8B77A;">TikTok</a>
+          </div>
+        </div>
+        <div>
+          <div style="font-family:'Newsreader',serif;font-style:italic;font-size:15px;color:#D8B77A;margin-bottom:16px;">Leistungen</div>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <a href="#leistungen" style="font-size:14px;color:#B9C1D0;transition:color .25s;" style-hover="color:#F7F3EA;">Laufende Steuerberatung</a>
+            <a href="#leistungen" style="font-size:14px;color:#B9C1D0;transition:color .25s;" style-hover="color:#F7F3EA;">Jahresabschlüsse</a>
+            <a href="#leistungen" style="font-size:14px;color:#B9C1D0;transition:color .25s;" style-hover="color:#F7F3EA;">Finanz- &amp; Lohnbuchhaltung</a>
+            <a href="#leistungen" style="font-size:14px;color:#B9C1D0;transition:color .25s;" style-hover="color:#F7F3EA;">Erbschaft- &amp; Schenkungsteuer</a>
+            <a href="#leistungen" style="font-size:14px;color:#B9C1D0;transition:color .25s;" style-hover="color:#F7F3EA;">Internationales Steuerrecht</a>
+          </div>
+        </div>
+        <div>
+          <div style="font-family:'Newsreader',serif;font-style:italic;font-size:15px;color:#D8B77A;margin-bottom:16px;">Kanzlei</div>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <a href="#kanzlei" style="font-size:14px;color:#B9C1D0;transition:color .25s;" style-hover="color:#F7F3EA;">Über uns</a>
+            <a href="#check" style="font-size:14px;color:#B9C1D0;transition:color .25s;" style-hover="color:#F7F3EA;">Steuer-Schnellcheck</a>
+            <a href="#ablauf" style="font-size:14px;color:#B9C1D0;transition:color .25s;" style-hover="color:#F7F3EA;">Ablauf &amp; Kanzleiwechsel</a>
+            <a href="#karriere" style="font-size:14px;color:#B9C1D0;transition:color .25s;" style-hover="color:#F7F3EA;">Karriere &amp; Jobs</a>
+            <a href="#aktuelles" style="font-size:14px;color:#B9C1D0;transition:color .25s;" style-hover="color:#F7F3EA;">Aktuelles aus dem Steuerrecht</a>
+          </div>
+        </div>
+        <div id="kooperation">
+          <div style="font-family:'Newsreader',serif;font-style:italic;font-size:15px;color:#D8B77A;margin-bottom:16px;">Kooperationspartner</div>
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div>
+              <div style="font-size:14.5px;font-weight:600;color:#F7F3EA;">Edvin Hodzic</div>
+              <div style="font-size:13px;color:#8E99AC;margin-top:3px;line-height:1.5;">Vermögensberater, Deutsche Vermögensberatung AG</div>
+            </div>
+            <div>
+              <div style="font-size:14.5px;font-weight:600;color:#F7F3EA;">Nermina Arnaut</div>
+              <div style="font-size:13px;color:#8E99AC;margin-top:3px;line-height:1.5;">Buchhaltungsservice</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="datenschutz" style="padding:26px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px;border-bottom:1px solid rgba(255,255,255,.14);">
+        <div style="font-size:12.5px;line-height:1.7;color:#8E99AC;">
+          <strong style="color:#B9C1D0;display:block;margin-bottom:5px;">Impressum</strong>
+          Kanzlei Jasmina Hodzic · Mühlthaler Str. 91c, 81475 München · USt-IdNr. DE363797524
+        </div>
+        <div style="font-size:12.5px;line-height:1.7;color:#8E99AC;">
+          <strong style="color:#B9C1D0;display:block;margin-bottom:5px;">Aufsichtsbehörde</strong>
+          Steuerberaterkammer München, Nederlinger Str. 9, 80638 München · Berufsbezeichnung: Steuerberaterin (verliehen in Deutschland)
+        </div>
+        <div style="font-size:12.5px;line-height:1.7;color:#8E99AC;">
+          <strong style="color:#B9C1D0;display:block;margin-bottom:5px;">Berufshaftpflicht</strong>
+          Generali Versicherungs AG, 90313 Nürnberg · Es gelten StBerG, StBVV, DVStB und Berufsordnung
+        </div>
+      </div>
+      <div style="padding-top:24px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;">
+        <span style="font-size:12.5px;color:#7B8598;">© 2026 Kanzlei Jasmina Hodzic · Steuerberaterin | Wirtschaftsjuristin | LL.M. | M.A.</span>
+        <div style="display:flex;flex-wrap:wrap;gap:20px;">
+          <a href="#datenschutz" style="font-size:12.5px;color:#8E99AC;transition:color .25s;" style-hover="color:#D8B77A;">Datenschutz</a>
+          <a href="#datenschutz" style="font-size:12.5px;color:#8E99AC;transition:color .25s;" style-hover="color:#D8B77A;">Impressum</a>
+          <a href="#top" style="font-size:12.5px;color:#8E99AC;transition:color .25s;" style-hover="color:#D8B77A;">Nach oben ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<sc-if value="{{ menu }}" hint-placeholder-val="{{ false }}">
+  <div style="position:fixed;inset:0;z-index:130;background:#F7F3EA;padding:22px clamp(18px,5vw,40px) 36px;display:flex;flex-direction:column;animation:v3fade .35s ease both;overflow-y:auto;">
+    <div style="display:flex;align-items:center;justify-content:space-between;height:52px;">
+      <span style="font-family:'Newsreader',serif;font-size:22px;color:#172641;">Hodzic</span>
+      <button onClick="{{ closeMenu }}" aria-label="Menü schließen" style="width:46px;height:46px;border-radius:2px;border:1px solid rgba(23,38,65,.2);background:transparent;color:#172641;font-size:18px;cursor:pointer;">✕</button>
+    </div>
+    <nav style="display:flex;flex-direction:column;margin-top:26px;">
+      <a href="#leistungen" onClick="{{ closeMenu }}" style="font-family:'Newsreader',serif;font-size:32px;color:#172641;padding:15px 0;border-bottom:1px solid rgba(23,38,65,.14);">Leistungen</a>
+      <a href="#kanzlei" onClick="{{ closeMenu }}" style="font-family:'Newsreader',serif;font-size:32px;color:#172641;padding:15px 0;border-bottom:1px solid rgba(23,38,65,.14);">Kanzlei</a>
+      <a href="#check" onClick="{{ closeMenu }}" style="font-family:'Newsreader',serif;font-size:32px;color:#172641;padding:15px 0;border-bottom:1px solid rgba(23,38,65,.14);">Steuer-Check</a>
+      <a href="#ablauf" onClick="{{ closeMenu }}" style="font-family:'Newsreader',serif;font-size:32px;color:#172641;padding:15px 0;border-bottom:1px solid rgba(23,38,65,.14);">Ablauf</a>
+      <a href="#digital" onClick="{{ closeMenu }}" style="font-family:'Newsreader',serif;font-size:32px;color:#172641;padding:15px 0;border-bottom:1px solid rgba(23,38,65,.14);">Digital</a>
+      <a href="#karriere" onClick="{{ closeMenu }}" style="font-family:'Newsreader',serif;font-size:32px;color:#172641;padding:15px 0;border-bottom:1px solid rgba(23,38,65,.14);">Karriere</a>
+      <a href="#faq" onClick="{{ closeMenu }}" style="font-family:'Newsreader',serif;font-size:32px;color:#172641;padding:15px 0;border-bottom:1px solid rgba(23,38,65,.14);">FAQ</a>
+    </nav>
+    <div style="margin-top:auto;padding-top:30px;display:flex;flex-direction:column;gap:10px;">
+      <a href="#kontakt" onClick="{{ closeMenu }}" style="display:flex;align-items:center;justify-content:center;gap:10px;padding:18px;border-radius:2px;background:#172641;color:#F7F3EA;font-size:16px;font-weight:600;">Kostenloses Erstgespräch →</a>
+      <a href="tel:+498954199094" style="display:flex;align-items:center;justify-content:center;padding:18px;border-radius:2px;border:1px solid rgba(23,38,65,.22);color:#172641;font-size:15px;font-weight:600;">089 541 990 940</a>
+    </div>
+  </div>
+</sc-if>
+
+<sc-if value="{{ consent }}" hint-placeholder-val="{{ false }}">
+  <div style="position:fixed;left:0;right:0;bottom:0;z-index:125;padding:14px clamp(14px,3vw,26px) calc(14px + env(safe-area-inset-bottom));">
+    <div style="max-width:1400px;margin:0 auto;background:#172641;border-radius:3px;padding:20px 22px;box-shadow:0 26px 54px -26px rgba(16,27,46,.6);display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;animation:v3fade .45s ease both;">
+      <div style="flex:1 1 380px;min-width:0;">
+        <div style="font-size:14.5px;font-weight:600;color:#F7F3EA;">Zustimmung verwalten</div>
+        <p style="margin:6px 0 0;font-size:13px;line-height:1.6;color:#A8B2C4;max-width:74ch;">Wir verwenden technisch notwendige Cookies. Für Statistik und Karten setzen wir zusätzliche Dienste ein — nur mit Ihrer Einwilligung.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <button onClick="{{ declineCookies }}" style="padding:13px 20px;border-radius:2px;border:1px solid rgba(255,255,255,.24);background:transparent;color:#E3E7EE;font-size:13.5px;font-weight:600;cursor:pointer;">Nur notwendige</button>
+        <button onClick="{{ acceptCookies }}" style="padding:13px 22px;border-radius:2px;border:none;background:#D8B77A;color:#101B2E;font-size:13.5px;font-weight:700;cursor:pointer;">Alle akzeptieren</button>
+      </div>
+    </div>
+  </div>
+</sc-if>
+
+<sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}">
+  <a href="#kontakt" style="position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:115;display:inline-flex;align-items:center;padding:15px 22px;border-radius:2px;background:#172641;color:#F7F3EA;font-size:14.5px;font-weight:600;box-shadow:0 18px 34px -16px rgba(16,27,46,.7);">Termin anfragen</a>
+</sc-if>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;hero3d&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Effekte&quot;},&quot;sceneDensity&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:22,&quot;min&quot;:8,&quot;max&quot;:40,&quot;step&quot;:2,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Effekte&quot;},&quot;reduceMotion&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Effekte&quot;}}">
+class Component extends DCLogic {
+  heroRef = React.createRef();
+  navRef = React.createRef();
+  railRef = React.createRef();
+  railLabelRef = React.createRef();
+  railScrollRef = React.createRef();
+
+  state = {
+    w: typeof window === 'undefined' ? 1280 : window.innerWidth,
+    menu: false, consent: false, sent: false, faq: 0,
+    rf: 'gmbh', umsatz: 450000,
+    flags: { ausland: false, immobilien: false, erbschaft: false, personal: false },
+    form: { name: '', mail: '', tel: '', firma: '', thema: 'Erstgespräch / neues Mandat', msg: '' }
+  };
+
+  componentDidMount() {
+    this.mx = 0; this.my = 0; this.sy = 0; this.spin = 0; this.vel = 0;
+    this.onResize = () => { this.setState({ w: window.innerWidth }); if (this.resize3d) this.resize3d(); };
+    this.onScroll = () => {
+      const y = window.pageYOffset || 0; this.sy = y;
+      const nav = this.navRef.current;
+      if (nav) {
+        const on = y > 40;
+        nav.style.background = on ? 'rgba(247,243,234,0.94)' : 'rgba(247,243,234,0)';
+        nav.style.borderBottomColor = on ? 'rgba(23,38,65,0.14)' : 'rgba(23,38,65,0)';
+        nav.style.backdropFilter = on ? 'blur(14px)' : 'none';
+      }
+      const rail = this.railRef.current;
+      if (rail) {
+        const max = document.body.scrollHeight - window.innerHeight;
+        rail.style.transform = 'scaleY(' + (max > 0 ? Math.min(1, y / max) : 0) + ')';
+      }
+      const lab = this.railLabelRef.current;
+      if (lab) {
+        const mid = y + window.innerHeight * 0.4;
+        let name = 'Kanzlei Hodzic';
+        const secs = document.querySelectorAll('[data-screen-label]');
+        for (let i = 0; i < secs.length; i++) {
+          const r = secs[i].getBoundingClientRect();
+          const top = r.top + y;
+          if (mid >= top && mid < top + r.height) name = secs[i].getAttribute('data-screen-label');
+        }
+        if (lab.textContent !== name) lab.textContent = name;
+      }
+    };
+    this.onMove = (e) => {
+      this.mx = (e.clientX / window.innerWidth - 0.5) * 2;
+      this.my = (e.clientY / window.innerHeight - 0.5) * 2;
+    };
+    window.addEventListener('resize', this.onResize);
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+    window.addEventListener('mousemove', this.onMove, { passive: true });
+    this.onScroll();
+    requestAnimationFrame(() => { this.initReveals(); this.initCounters(); });
+    this.waitForThree(0);
+    this.bindDrag();
+    try { if (!localStorage.getItem('jh3_consent')) this.consentTimer = setTimeout(() => this.setState({ consent: true }), 1300); } catch (e) {}
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('resize', this.onResize);
+    window.removeEventListener('scroll', this.onScroll);
+    window.removeEventListener('mousemove', this.onMove);
+    if (this.raf) cancelAnimationFrame(this.raf);
+    if (this.consentTimer) clearTimeout(this.consentTimer);
+    if (this.io) this.io.disconnect();
+    if (this.io2) this.io2.disconnect();
+    if (this.unbindDrag) this.unbindDrag();
+  }
+
+  initReveals() {
+    if (this.props.reduceMotion) return;
+    const els = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
+    if (!els.length || !window.IntersectionObserver) return;
+    els.forEach((el) => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(24px)';
+      el.style.transition = 'opacity .85s cubic-bezier(.2,.8,.2,1), transform .95s cubic-bezier(.2,.8,.2,1)';
+    });
+    this.io = new IntersectionObserver((ents) => {
+      ents.forEach((en) => {
+        if (!en.isIntersecting) return;
+        const d = parseFloat(en.target.getAttribute('data-reveal')) || 0;
+        en.target.style.transitionDelay = d + 'ms';
+        en.target.style.opacity = '1';
+        en.target.style.transform = 'none';
+        this.io.unobserve(en.target);
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
+    els.forEach((el) => this.io.observe(el));
+  }
+
+  initCounters() {
+    const els = Array.prototype.slice.call(document.querySelectorAll('[data-count]'));
+    if (!els.length || !window.IntersectionObserver || this.props.reduceMotion) return;
+    this.io2 = new IntersectionObserver((ents) => {
+      ents.forEach((en) => { if (en.isIntersecting) { this.runCount(en.target); this.io2.unobserve(en.target); } });
+    }, { threshold: 0.5 });
+    els.forEach((el) => this.io2.observe(el));
+  }
+
+  runCount(el) {
+    const target = parseFloat(el.getAttribute('data-count')) || 0;
+    const suffix = el.getAttribute('data-suffix') || '';
+    const t0 = performance.now(), dur = 1500;
+    const step = (t) => {
+      const p = Math.min(1, (t - t0) / dur);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))).toLocaleString('de-DE') + suffix;
+      if (p < 1) requestAnimationFrame(step);
+    };
+    el.textContent = '0' + suffix;
+    requestAnimationFrame(step);
+  }
+
+  /* ---------- 3D: drehbarer Aktenstapel ---------- */
+  waitForThree(tries) {
+    if (this.props.hero3d === false) return;
+    if (window.THREE) { this.build3d(); return; }
+    if (tries > 60) return;
+    setTimeout(() => this.waitForThree(tries + 1), 150);
+  }
+
+  build3d() {
+    const THREE = window.THREE, cv = this.heroRef.current;
+    if (!THREE || !cv) return;
+    let w = cv.clientWidth || 1, h = cv.clientHeight || 1;
+    const renderer = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.setSize(w, h, false);
+    if (THREE.sRGBEncoding) renderer.outputEncoding = THREE.sRGBEncoding;
+    const scene = new THREE.Scene();
+    const cam = new THREE.PerspectiveCamera(34, w / h, 0.1, 100);
+    cam.position.set(0, 1.4, 15);
+    const group = new THREE.Group();
+    scene.add(group);
+
+    const n = Math.max(8, Math.min(40, Math.round(this.props.sceneDensity || 22)));
+    const geo = new THREE.BoxGeometry(4.1, 0.11, 2.9);
+    const edges = new THREE.EdgesGeometry(geo);
+    this.sheets = [];
+    for (let i = 0; i < n; i++) {
+      const t = i / (n - 1);
+      const m = new THREE.Mesh(geo, new THREE.MeshPhysicalMaterial({
+        color: i % 4 === 0 ? 0xc9a978 : 0x1d2f4f,
+        metalness: 0.2, roughness: 0.45, transparent: true,
+        opacity: 0.5 + Math.sin(t * Math.PI) * 0.42, clearcoat: 0.8, clearcoatRoughness: 0.4
+      }));
+      m.position.y = (t - 0.5) * 7.4;
+      m.rotation.y = t * Math.PI * 1.1;
+      m.rotation.z = Math.sin(t * Math.PI * 2) * 0.03;
+      const s = 0.62 + Math.sin(t * Math.PI) * 0.5;
+      m.scale.set(s, 1, s);
+      m.add(new THREE.LineSegments(edges, new THREE.LineBasicMaterial({ color: 0x8f6528, transparent: true, opacity: 0.28 })));
+      m.userData.base = t * Math.PI * 1.1;
+      m.userData.t = t;
+      group.add(m);
+      this.sheets.push(m);
+    }
+
+    scene.add(new THREE.HemisphereLight(0xfffaf0, 0xd9d0bc, 1.15));
+    const d1 = new THREE.DirectionalLight(0xffffff, 1.9); d1.position.set(-5, 8, 7); scene.add(d1);
+    const d2 = new THREE.DirectionalLight(0xd8b77a, 1.5); d2.position.set(7, 2, 5); scene.add(d2);
+    const d3 = new THREE.DirectionalLight(0x9fb0cc, 1.1); d3.position.set(0, -6, -5); scene.add(d3);
+
+    this.resize3d = () => {
+      if (!cv.clientWidth) return;
+      w = cv.clientWidth; h = cv.clientHeight;
+      renderer.setSize(w, h, false);
+      cam.aspect = w / h; cam.updateProjectionMatrix();
+      const k = Math.min(1, Math.max(0.52, Math.min(w / 560, h / 400))) * 0.92;
+      group.scale.set(k, k, k);
+    };
+    this.resize3d();
+
+    let down = false, lastX = 0;
+    const onDown = (e) => { down = true; lastX = e.clientX; this.vel = 0; cv.style.cursor = 'grabbing'; };
+    const onUp = () => { down = false; cv.style.cursor = 'grab'; };
+    const onMoveX = (e) => {
+      if (!down) return;
+      const dx = e.clientX - lastX; lastX = e.clientX;
+      this.vel = dx * 0.006; this.spin += this.vel;
+    };
+    cv.addEventListener('pointerdown', onDown);
+    window.addEventListener('pointerup', onUp);
+    window.addEventListener('pointermove', onMoveX);
+    this.unbind3d = () => {
+      cv.removeEventListener('pointerdown', onDown);
+      window.removeEventListener('pointerup', onUp);
+      window.removeEventListener('pointermove', onMoveX);
+    };
+
+    const still = !!this.props.reduceMotion;
+    const tick = () => {
+      this.raf = requestAnimationFrame(tick);
+      if (this.sy > window.innerHeight * 1.2) return;
+      const t = performance.now() * 0.0002;
+      if (!down) { this.spin += this.vel; this.vel *= 0.94; if (!still) this.spin += 0.0022; }
+      group.rotation.y = this.spin + this.mx * 0.12;
+      group.rotation.x = -0.06 + this.my * 0.07;
+      if (!still) {
+        for (let i = 0; i < this.sheets.length; i++) {
+          const p = this.sheets[i];
+          p.position.y = (p.userData.t - 0.5) * 7.4 + Math.sin(t * 2.4 + i * 0.5) * 0.07;
+          p.rotation.y = p.userData.base + Math.sin(t * 1.8 + i * 0.3) * 0.06;
+        }
+      }
+      renderer.render(scene, cam);
+    };
+    tick();
+  }
+
+  /* ---------- Leistungen-Galerie: ziehen ---------- */
+  bindDrag() {
+    const el = this.railScrollRef.current;
+    if (!el) return;
+    let down = false, sx = 0, sl = 0;
+    const d = (e) => { down = true; sx = e.clientX; sl = el.scrollLeft; el.style.cursor = 'grabbing'; };
+    const m = (e) => { if (!down) return; el.scrollLeft = sl - (e.clientX - sx); };
+    const u = () => { down = false; el.style.cursor = 'grab'; };
+    el.addEventListener('pointerdown', d);
+    window.addEventListener('pointermove', m);
+    window.addEventListener('pointerup', u);
+    this.unbindDrag = () => {
+      el.removeEventListener('pointerdown', d);
+      window.removeEventListener('pointermove', m);
+      window.removeEventListener('pointerup', u);
+    };
+  }
+  scrollRail(dir) {
+    const el = this.railScrollRef.current;
+    if (!el) return;
+    el.scrollBy({ left: dir * Math.min(el.clientWidth * 0.8, 400), behavior: 'smooth' });
+  }
+  next = () => this.scrollRail(1);
+  prev = () => this.scrollRail(-1);
+
+  magnet = (e) => {
+    if (this.state.w < 900) return;
+    const el = e.currentTarget, r = el.getBoundingClientRect();
+    const px = (e.clientX - r.left) / r.width - 0.5;
+    el.style.transform = 'translate(' + (px * 7).toFixed(1) + 'px,-2px)';
+  };
+  unmagnet = (e) => { e.currentTarget.style.transform = ''; };
+  tilt = (e) => {
+    if (this.state.w < 900) return;
+    const el = e.currentTarget, r = el.getBoundingClientRect();
+    const px = (e.clientX - r.left) / r.width - 0.5;
+    const py = (e.clientY - r.top) / r.height - 0.5;
+    el.style.transform = 'perspective(1300px) rotateY(' + (px * 7).toFixed(2) + 'deg) rotateX(' + (-py * 6).toFixed(2) + 'deg) translateY(-5px)';
+  };
+  untilt = (e) => { e.currentTarget.style.transform = ''; };
+
+  openMenu = () => this.setState({ menu: true });
+  closeMenu = () => this.setState({ menu: false });
+  acceptCookies = () => { try { localStorage.setItem('jh3_consent', 'all'); } catch (e) {} this.setState({ consent: false }); };
+  declineCookies = () => { try { localStorage.setItem('jh3_consent', 'necessary'); } catch (e) {} this.setState({ consent: false }); };
+  reset = () => this.setState({ sent: false });
+  submit = (e) => { e.preventDefault(); this.setState({ sent: true }); };
+  setField = (k) => (e) => { const v = e.target.value; this.setState((s) => ({ form: Object.assign({}, s.form, { [k]: v }) })); };
+  setUmsatz = (e) => this.setState({ umsatz: parseInt(e.target.value, 10) || 20000 });
+
+  scrollTo(id) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    window.scrollTo({ top: el.getBoundingClientRect().top + (window.pageYOffset || 0) - 88, behavior: 'smooth' });
+  }
+
+  prefill = () => {
+    const s = this.state, f = s.flags, themen = [];
+    if (f.ausland) themen.push('Auslandsbezug');
+    if (f.immobilien) themen.push('Immobilien');
+    if (f.erbschaft) themen.push('Erbschaft/Schenkung');
+    if (f.personal) themen.push('Mitarbeiter/Lohn');
+    const msg = 'Mein Steuer-Schnellcheck: ' + this.rfLabel(s.rf) + ', Volumen ca. ' + s.umsatz.toLocaleString('de-DE') + ' €'
+      + (themen.length ? ', Themen: ' + themen.join(', ') : '') + '. Ich möchte das Ergebnis in einem Erstgespräch besprechen.';
+    this.setState((st) => ({ form: Object.assign({}, st.form, { msg: msg, thema: 'Erstgespräch / neues Mandat' }) }));
+    setTimeout(() => this.scrollTo('kontakt'), 60);
+  };
+
+  rfLabel(rf) {
+    return { privat: 'Privatperson', frei: 'Freiberuflich', einzel: 'Einzelunternehmen', gmbh: 'GmbH / UG' }[rf] || 'Unternehmen';
+  }
+
+  calc() {
+    const s = this.state, f = s.flags, u = s.umsatz;
+    const base = { privat: 0.010, frei: 0.017, einzel: 0.021, gmbh: 0.026 }[s.rf] || 0.02;
+    let lo = u * base, hi = u * base * 2.05;
+    if (f.ausland) { lo += u * 0.004; hi += u * 0.012; }
+    if (f.immobilien) { lo += u * 0.003; hi += u * 0.010; }
+    if (f.erbschaft) { lo += 2200; hi += u * 0.018 + 8000; }
+    if (f.personal) { lo += 700; hi += 3400; }
+    hi = Math.min(hi, u * 0.14 + 12000);
+    let hrs = { privat: 14, frei: 48, einzel: 72, gmbh: 118 }[s.rf] || 60;
+    if (f.personal) hrs += 65;
+    if (f.ausland) hrs += 26;
+    if (f.immobilien) hrs += 16;
+    if (f.erbschaft) hrs += 20;
+    const r = (x) => Math.max(300, Math.round(x / 100) * 100);
+    return { lo: r(lo), hi: r(hi), hrs: Math.round(hrs) };
+  }
+
+  buildModules() {
+    const s = this.state, f = s.flags, m = [];
+    if (s.rf === 'privat') m.push({ title: 'Einkommensteuererklärung', why: 'Vollständige Erstellung und fristgerechte Abgabe.' });
+    else {
+      m.push({ title: 'Laufende Steuerberatung', why: 'Finanzbuchhaltung, USt-Voranmeldungen, Auswertungen zur Steuerung.' });
+      m.push({ title: 'Jahresabschluss', why: 'Nach handels- und steuerrechtlichen Vorgaben, inklusive Analyse.' });
+    }
+    if (s.rf === 'gmbh') m.push({ title: 'Gestaltung Gesellschafter-Geschäftsführer', why: 'Gehalt, Ausschüttung und Rücklagen steuerlich abgestimmt.' });
+    if (f.personal) m.push({ title: 'Lohn- und Gehaltsabrechnung', why: 'Inklusive Meldungen an Sozialversicherung und Finanzverwaltung.' });
+    if (f.ausland) m.push({ title: 'Internationales Steuerrecht', why: 'Doppelbesteuerungsabkommen, Compliance und Reporting (CRS/FATCA).' });
+    if (f.immobilien) m.push({ title: 'Immobilien im Steuerrecht', why: 'Vermietung, Abschreibung, Veräußerungsfristen und Übertragung.' });
+    if (f.erbschaft) m.push({ title: 'Erbschaft- & Schenkungsteuer', why: 'Freibeträge, Bewertung und gestaffelte Übertragung planen.' });
+    if (s.umsatz > 800000 && s.rf !== 'privat') m.push({ title: 'Umstrukturierung prüfen', why: 'Ab dieser Größe lohnt der Blick auf Rechtsform und Struktur.' });
+    m.push({ title: 'Digitale Zusammenarbeit', why: 'Dokumenten-Upload, cloudbasierte Buchhaltung, Online-Termine.' });
+    return m.slice(0, 6);
+  }
+
+  renderVals() {
+    const s = this.state, res = this.calc();
+    const fmt = (x) => x.toLocaleString('de-DE');
+    const mk = (on) => ({
+      border: on ? '#A9773A' : 'rgba(23,38,65,.2)',
+      bg: on ? 'rgba(169,119,58,.12)' : 'transparent',
+      fg: on ? '#172641' : '#59544A',
+      boxBorder: on ? '#A9773A' : 'rgba(23,38,65,.3)',
+      boxBg: on ? '#A9773A' : 'transparent',
+      mark: on ? '✓' : ''
+    });
+    const forms = [
+      { key: 'privat', label: 'Privatperson' }, { key: 'frei', label: 'Freiberuflich' },
+      { key: 'einzel', label: 'Einzelunternehmen' }, { key: 'gmbh', label: 'GmbH / UG' }
+    ].map((f) => {
+      const st = mk(s.rf === f.key);
+      return { label: f.label, border: st.border, bg: st.bg, fg: st.fg, pick: () => this.setState({ rf: f.key }) };
+    });
+    const flagList = [
+      { key: 'ausland', label: 'Auslandsbezug' }, { key: 'immobilien', label: 'Immobilien' },
+      { key: 'erbschaft', label: 'Erbschaft / Schenkung geplant' }, { key: 'personal', label: 'Mitarbeiter' }
+    ].map((f) => Object.assign({ label: f.label }, mk(!!s.flags[f.key]), {
+      toggle: () => this.setState((p) => ({ flags: Object.assign({}, p.flags, { [f.key]: !p.flags[f.key] }) }))
+    }));
+    const faqs = [
+      { q: 'Was kostet die Zusammenarbeit?', a: 'Die Vergütung richtet sich nach der Steuerberatervergütungsverordnung (StBVV). Nach dem Erstgespräch erhalten Sie eine transparente Einschätzung des Betreuungsumfangs — für laufende Mandate sind monatliche Pauschalen möglich, damit Ihre Kosten planbar bleiben.' },
+      { q: 'Kann ich meinen Steuerberater wechseln — und wie aufwendig ist das?', a: 'Ein Wechsel ist grundsätzlich jederzeit möglich und für Sie mit wenig Aufwand verbunden. Wir übernehmen die Kommunikation mit dem Vorberater, die Datenübernahme und die Anzeige der Vollmacht beim Finanzamt.' },
+      { q: 'Arbeiten Sie vollständig digital?', a: 'Ja. Belege und Unterlagen tauschen wir über eine geschützte Online-Plattform aus, die Buchhaltung läuft cloudbasiert und Besprechungen finden per Video oder in der Kanzlei statt. Wer Papier bevorzugt, wird selbstverständlich weiterhin so betreut.' },
+      { q: 'Welche Fristen gelten für meine Steuererklärung?', a: 'Mit steuerlicher Vertretung verlängert sich die Abgabefrist gegenüber der Eigenabgabe deutlich. Wir überwachen Ihre Termine, erinnern rechtzeitig an fehlende Unterlagen und beantragen bei Bedarf Fristverlängerungen.' },
+      { q: 'Betreuen Sie auch internationale Sachverhalte?', a: 'Ja — ein Schwerpunkt der Kanzlei. Wir beraten zu Doppelbesteuerungsabkommen, Auslandseinkünften, Wegzug und Zuzug sowie zu Melde- und Reportingpflichten wie CRS und FATCA.' },
+      { q: 'In welchen Sprachen werden wir beraten?', a: 'Auf Deutsch, Bosnisch, Kroatisch, Serbisch und Englisch — Steuerthemen sind komplex genug, ohne dass die Sprache zur Hürde wird.' }
+    ].map((f, i) => ({
+      q: f.q, a: f.a, open: s.faq === i, sign: s.faq === i ? '−' : '+',
+      toggle: () => this.setState((p) => ({ faq: p.faq === i ? -1 : i }))
+    }));
+
+    return {
+      heroRef: this.heroRef, navRef: this.navRef, railRef: this.railRef,
+      railLabelRef: this.railLabelRef, railScrollRef: this.railScrollRef,
+      isDesktop: s.w >= 1120, isMobile: s.w < 1120,
+      menu: s.menu, consent: s.consent, sent: s.sent, notSent: !s.sent,
+      openMenu: this.openMenu, closeMenu: this.closeMenu,
+      acceptCookies: this.acceptCookies, declineCookies: this.declineCookies,
+      tilt: this.tilt, untilt: this.untilt, magnet: this.magnet, unmagnet: this.unmagnet,
+      next: this.next, prev: this.prev, dragStart: () => {},
+      submit: this.submit, reset: this.reset, prefill: this.prefill,
+      fName: s.form.name, fMail: s.form.mail, fTel: s.form.tel, fFirma: s.form.firma, fThema: s.form.thema, fMsg: s.form.msg,
+      setName: this.setField('name'), setMail: this.setField('mail'), setTel: this.setField('tel'),
+      setFirma: this.setField('firma'), setThema: this.setField('thema'), setMsg: this.setField('msg'),
+      umsatz: s.umsatz, setUmsatz: this.setUmsatz, umsatzText: fmt(s.umsatz) + ' €',
+      volumeLabel: s.rf === 'privat' ? 'Bruttojahreseinkommen' : 'Jahresumsatz',
+      profileLabel: this.rfLabel(s.rf),
+      potentialText: fmt(res.lo) + ' – ' + fmt(res.hi) + ' €',
+      hoursText: '≈ ' + res.hrs + ' Std./Jahr',
+      modules: this.buildModules(), forms: forms, flagList: flagList, faqs: faqs,
+      audiences: [
+        { no: 'I', delay: 0, title: 'Unternehmen & GmbH', text: 'Laufende Buchhaltung, Jahresabschluss, Lohn und Gestaltung der Rechtsform — aus einer Hand.' },
+        { no: 'II', delay: 70, title: 'Privatpersonen', text: 'Einkommensteuer, Vermietung, Kapitalanlagen und Vermögensübertragung in der Familie.' },
+        { no: 'III', delay: 140, title: 'Internationale Mandanten', text: 'Auslandseinkünfte, Zuzug und Wegzug, Doppelbesteuerung — mehrsprachig betreut.' },
+        { no: 'IV', delay: 210, title: 'Existenzgründer', text: 'Rechtsformwahl, Anmeldung, erste Buchhaltung und Liquiditätsplanung von Tag eins an.' }
+      ],
+      services: [
+        { no: '01', tag: 'Grundlage', title: 'Steuerberatung für Privatpersonen und Unternehmen', text: 'Umfassende, individuelle Beratung — zugeschnitten auf Ihre Situation, verständlich erklärt.', items: ['Erstberatung und Strategie', 'Privatpersonen und Unternehmen', 'Vertretung gegenüber dem Finanzamt'] },
+        { no: '02', tag: 'Laufend', title: 'Laufende Steuerberatung', text: 'Die Pflichten laufen zuverlässig im Hintergrund, damit Sie sich auf Ihr Geschäft konzentrieren.', items: ['Jahresabschlüsse', 'Steuererklärungen', 'Finanzbuchhaltung', 'Lohnbuchhaltung'] },
+        { no: '03', tag: 'Schwerpunkt', title: 'Internationales Steuerrecht', text: 'Grenzüberschreitende Sachverhalte sicher gestalten und Doppelbesteuerung vermeiden.', items: ['Doppelbesteuerungsabkommen (DBA)', 'Internationale Steuerplanung', 'Compliance & Reporting (CRS, FATCA)', 'Vertretung vor Finanzbehörden'] },
+        { no: '04', tag: 'Schwerpunkt', title: 'Erbschaft- & Schenkungsteuer', text: 'Vermögen übertragen, ohne dass die Steuer die Planung bestimmt — rechtzeitig gestaltet.', items: ['Freibeträge optimal nutzen', 'Bewertung und Gestaltung', 'Nachlassplanung'] },
+        { no: '05', tag: 'Projekt', title: 'Umstrukturierung & Umwandlung', text: 'Strategische Schritte, die präzise Ausführung verlangen — steuerlich durchgerechnet.', items: ['Beratung zur Unternehmensstruktur', 'Unternehmensübertragungen', 'Fusionen und Übernahmen', 'Restrukturierung'] },
+        { no: '06', tag: 'Gestaltung', title: 'Steueroptimierung & -planung', text: 'Gestaltung statt Rückblick: Wir planen das Steuerjahr, bevor es abgelaufen ist.', items: ['Individuelle Steuergestaltung', 'Liquiditätsplanung', 'Jährliche Steuerplanung'] },
+        { no: '07', tag: 'Digital', title: 'Digitale Lösungen', text: 'Effiziente Prozesse und transparente Kommunikation — von überall, jederzeit einsehbar.', items: ['Online-Plattform für Dokumente', 'Cloudbasierte Buchhaltung', 'Online-Meetings und Beratung'] }
+      ],
+      philosophy: [
+        { no: 'I', title: 'Kommunikation', text: 'Offen und transparent — der Schlüssel zu einer erfolgreichen Zusammenarbeit.' },
+        { no: 'II', title: 'Verstehen', text: 'Wir nehmen uns die Zeit, Ihre Anliegen und Ziele genau zu verstehen.' },
+        { no: 'III', title: 'Erfüllung und darüber hinaus', text: 'Nicht nur Pflichten erledigen, sondern Ihre Situation optimieren.' },
+        { no: 'IV', title: 'Aktive Unterstützung', text: 'Partnerin für finanzielle Klarheit und unternehmerischen Erfolg.' }
+      ],
+      steps: [
+        { no: 'I', delay: 0, title: 'Erstgespräch', text: 'Kostenlos und unverbindlich. Sie schildern Ihre Situation, wir sagen offen, wie wir helfen können.', meta: '30 Minuten · vor Ort, telefonisch oder per Video' },
+        { no: 'II', delay: 80, title: 'Analyse & Angebot', text: 'Wir sichten Ihre Unterlagen, definieren den Betreuungsumfang und nennen die Kosten transparent.', meta: 'Innerhalb weniger Tage' },
+        { no: 'III', delay: 160, title: 'Digitales Onboarding', text: 'Vollmacht, Zugänge, Datenübernahme vom Vorberater — Ihr Mandantenportal steht bereit.', meta: 'Wir übernehmen die Kommunikation' },
+        { no: 'IV', delay: 240, title: 'Laufende Betreuung', text: 'Feste Ansprechpartnerin, Fristen im Blick, proaktive Empfehlungen statt Rückblick.', meta: 'Ganzjährig erreichbar' }
+      ],
+      digital: [
+        { no: 'I', title: 'Online-Plattform für Dokumente', text: 'Belege hochladen, wann es Ihnen passt — geschützt, sortiert und jederzeit abrufbar.' },
+        { no: 'II', title: 'Cloudbasierte Buchhaltung', text: 'Aktuelle Zahlen statt Jahresrückblick: Auswertungen sind laufend einsehbar.' },
+        { no: 'III', title: 'Online-Meetings & Beratung', text: 'Termine per Video — ohne Anfahrt, mit gemeinsamem Blick auf dieselben Unterlagen.' }
+      ],
+      portalRows: [
+        { name: 'Eingangsrechnungen_Q3.zip', meta: 'hochgeladen · 12,4 MB', status: 'verbucht', color: '#5C7A52' },
+        { name: 'Lohnjournal_09.pdf', meta: 'Kanzlei · vor 2 Tagen', status: 'bereit', color: '#5C7A52' },
+        { name: 'Jahresabschluss_2025.pdf', meta: 'in Bearbeitung', status: 'läuft', color: '#8F6528' },
+        { name: 'Vollmacht_Finanzamt.pdf', meta: 'signiert · archiviert', status: 'erledigt', color: '#8B857A' }
+      ],
+      careerPerks: [
+        { title: 'Flexible Zeiten & Homeoffice', text: 'Kernzeiten statt Präsenzpflicht — die Kanzlei arbeitet vollständig digital.' },
+        { title: 'Fortbildung, die zählt', text: 'Wir finanzieren Steuerfachwirt, Bilanzbuchhalter und das Steuerberaterexamen.' },
+        { title: 'Fachlich anspruchsvoll', text: 'Internationales Steuerrecht und Erbschaftsteuer statt reiner Routinefälle.' }
+      ],
+      roles: ['Steuerfachangestellte/r', 'Bilanzbuchhalter/in', 'Steuerfachwirt/in', 'Werkstudent/in Steuern'],
+      newsSlots: [
+        { cat: 'Fristen', hint: 'Beitrag aus „Aktuelles aus dem Steuerrecht“ einsetzen — Titel, Datum, zwei Sätze Teaser.' },
+        { cat: 'Erbschaftsteuer', hint: 'Beitrag aus „Aktuelles aus dem Steuerrecht“ einsetzen — Titel, Datum, zwei Sätze Teaser.' },
+        { cat: 'International', hint: 'Beitrag aus „Aktuelles aus dem Steuerrecht“ einsetzen — Titel, Datum, zwei Sätze Teaser.' }
+      ],
+      trust: [
+        { label: 'DSGVO-konform', text: 'Datenverarbeitung nach deutschem Recht' },
+        { label: 'Verschlüsselt', text: 'Gesicherter Dokumentenaustausch' },
+        { label: 'Steuerberaterkammer München', text: 'Bestellte Steuerberaterin' },
+        { label: 'Berufshaftpflicht', text: 'Generali Versicherungs AG' }
+      ]
+    };
+  }
+}
+
+</script>
+</body>
+</html>

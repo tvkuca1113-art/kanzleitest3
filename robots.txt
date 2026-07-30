@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://steuerberaterin-hodzic.de/sitemap.xml
